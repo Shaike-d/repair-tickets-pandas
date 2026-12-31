@@ -1,0 +1,1225 @@
+ticket_id,opened,closed,unit,equipment,priority,technician,parts_cost,labor_hours,status
+T-0001,1/27/2026,2/2/2026,Alpha,Generator,3,Lior Azulay,539,7.5,Closed
+T-0002,4/26/2026,4/27/2026,Alpha,Vehicle,1,Dana Levi,1345,6.8,Closed
+T-0003,5/23/2026,6/3/2026, echo,Vehicle,3,Dana Levi,2084,5.1,Closed
+T-0004,4/19/2026,4/30/2026,Delta,Drone,3,Dana Levi,1375,3.6,Closed
+T-0005,6/30/2026,7/11/2026,Alpha,Vehicle,3,Dana Levi,1074,6.2,Closed
+T-0006,3/6/2026,3/17/2026,Delta,Night Vision,3,Maya Biton,362 USD,3.3,Closed
+T-0007,4/28/2026,5/9/2026,Alpha,Radio,3,Maya Biton,174,4.0,Closed
+T-0008,4/23/2026,4/29/2026,Alpha,Night Vision,2,Dana Levi,805,5.5,Closed
+T-0009,1/4/2026,1/7/2026,Bravo , night vision,2,Yoav Peretz,873,2.1,Closed
+T-0010,5/28/2026,6/2/2026,Charlie,Radio,2,Maya Biton,93,2.2,Closed
+T-0011,3/20/2026,3/31/2026,BRAVO,Drone,3,Maya Biton,"$2,710",4.8,Closed
+T-0012,5/11/2026,5/21/2026,Charlie,Drone,3,Dana Levi,1009 USD,5.9,Closed
+T-0013,6/23/2026,,Delta, vehicle,2,Omer Cohen,1305,7.2,Open
+T-0014,6/15/2026,6/26/2026,delta,Night Vision,3,Omer Cohen,805,3.5,Closed
+T-0015,4/29/2026,5/4/2026,Delta,Generator,2,Noa Mizrahi,853,7.5,Closed
+T-0016,4/27/2026,5/1/2026,Alpha,Night Vision ,2,Dana Levi,913,2.1,Closed
+T-0017,5/23/2026,6/4/2026,Echo,RADIO,3,Noa Mizrahi,77,1.9,CLOSED
+T-0018,6/15/2026,6/19/2026,Alpha,NIGHT VISION,3,Omer Cohen,806,2.9,Closed
+T-0019,3/2/2026,3/3/2026,Charlie,Generator,1,Dana Levi,30,3.3,Closed
+T-0020,6/2/2026,6/7/2026,Alpha,Drone,2,Omer Cohen,1372,6.3,Closed
+T-0021,3/14/2026,,Alpha,Night Vision,2,Dana Levi,738,3.2,Closed
+T-0022,6/8/2026,6/12/2026, echo,Radio,3,Omer Cohen,103,3.6,Closed
+T-0023,2/16/2026,3/5/2026, bravo,Night Vision,3,Omer Cohen,550,4.7,Closed
+T-0024,2/15/2026,3/4/2026, charlie,Radio,3,Dana Levi,115,3.5,Closed
+T-0025,4/13/2026,4/21/2026,Alpha,Drone,3,Omer Cohen,1268,3.4,Closed
+T-0026,2/9/2026,2/12/2026,Echo,GENERATOR,1,Yoav Peretz,1149,2.8,Closed
+T-0027,5/17/2026,5/18/2026,Bravo,Night Vision,1,Dana Levi,674,4.5,Closed
+T-0028,3/27/2026,4/2/2026,Echo,Radio,1,Yoav Peretz,$132,1.9,Closed
+T-0029,4/2/2026,,Alpha ,Night Vision,3,Yoav Peretz,2064,4.8,Open
+T-0030,2/9/2026,2/15/2026,Charlie,Radio,2,Maya Biton,210,2.4,Closed
+T-0031,5/13/2026,5/16/2026,Charlie,GENERATOR,2,Maya Biton,497,6.9,Closed
+T-0032,3/26/2026,3/30/2026,Bravo,Radio,2,Maya Biton,183,1.7,Closed
+T-0033,2/24/2026,3/5/2026,Charlie,Generator,3,Yoav Peretz,1072,7.4,Closed 
+T-0034,2/1/2026,2/8/2026,Charlie,Radio,3,Maya Biton,141,2.6,Closed
+T-0035,3/26/2026,3/28/2026,Echo,Vehicle,2,Lior Azulay,2170,9.3,Closed
+T-0036,1/10/2026,1/13/2026,Delta,Drone,2,Dana Levi,1419,4.4,Closed
+T-0037,1/25/2026,1/28/2026,Echo,Night Vision,2,Dana Levi,374,4.5,Closed
+T-0038,1/12/2026,1/15/2026,Echo,Radio,1,Yoav Peretz,123,1.7,Closed
+T-0039,4/4/2026,4/10/2026, alpha,Vehicle,1,Yoav Peretz,"$1,790",6.0,Closed
+T-0040,5/4/2026,5/16/2026,Echo,night vision,3,Noa Mizrahi,484,3.8,Closed
+T-0041,5/14/2026,5/23/2026,Bravo,Night Vision,3,Maya Biton,$758,4.0,Closed
+T-0042,5/24/2026,6/1/2026,Charlie,Night Vision,3,Omer Cohen,313 USD,3.5,Closed 
+T-0043,3/13/2026,3/20/2026,Echo,radio,3,Dana Levi,$142,3.7,closed
+T-0044,1/8/2026,1/15/2026,Bravo ,Generator,3,Maya Biton,559,5.3, closed
+T-0045,6/28/2026,,Alpha,Radio,2,Lior Azulay,44,2.5,Open
+T-0046,4/19/2026,4/24/2026,Delta,RADIO,1,Yoav Peretz,111,1.7,Closed
+T-0047,6/9/2026,6/12/2026,Alpha,Night Vision,2,Lior Azulay,$219,5.4,Closed
+T-0048,5/3/2026,5/9/2026,Charlie ,Radio,2,Dana Levi,57,4.8,Closed
+T-0049,3/25/2026,,Echo,Radio,3,Maya Biton,85,2.7,Open
+T-0050,5/25/2026,5/30/2026,Alpha ,Vehicle,1,Yoav Peretz,"$2,200",7.7,Closed
+T-0051,1/19/2026,1/25/2026,Bravo,Vehicle,2,Dana Levi,1794,6.4,Closed
+T-0052,4/18/2026,4/20/2026,Bravo,Generator,2,Noa Mizrahi,$400,7.5,Closed
+T-0053,3/17/2026,3/20/2026,Delta,Night Vision,2,Omer Cohen,752 USD,0.8,Closed
+T-0054,5/22/2026,5/25/2026,Echo,Generator,2,Dana Levi,"$1,081",1.9,Closed
+T-0055,3/7/2026,,Bravo ,Vehicle,3,Dana Levi,1300,4.1,Open
+T-0056,2/18/2026,2/25/2026,Delta,Night Vision,2,Dana Levi,851,4.4,Closed
+T-0057,5/19/2026,,Echo, radio,3,Maya Biton,111,3.5,OPEN
+T-0058,2/21/2026,2/27/2026, echo,RADIO,2,Maya Biton,226,2.3,Closed
+T-0059,6/27/2026,7/5/2026,Echo,Drone,3,Yoav Peretz,1554,7.8,Closed
+T-0060,6/16/2026,6/23/2026,Charlie,Radio,3,Dana Levi,151,3.4,Closed
+T-0061,4/28/2026,5/10/2026,Alpha,Generator,3,Lior Azulay,$900,4.6, closed
+T-0062,1/6/2026,1/11/2026,Echo ,Generator,2,Noa Mizrahi,576,8.3,Closed
+T-0063,3/18/2026,,Delta, drone,2,Yoav Peretz,1003 USD,6.7,Closed
+T-0064,2/12/2026,2/16/2026,Delta,Radio,3,Noa Mizrahi,116,3.6,Closed
+T-0065,2/14/2026,2/25/2026,Charlie,Generator ,3,Omer Cohen,1020,4.2,Closed
+T-0066,5/12/2026,5/20/2026,Alpha,Vehicle,3,Maya Biton,1621,14.5,Closed
+T-0067,4/10/2026,4/21/2026,Echo,Vehicle,3,Noa Mizrahi,838,11.2,Closed
+T-0068,6/8/2026,6/17/2026,Alpha,Radio ,2,Yoav Peretz,99,2.4,Closed
+T-0069,1/26/2026,2/4/2026,Charlie,Vehicle,3,Lior Azulay,2603,9.2,Closed
+T-0070,3/29/2026,4/12/2026,BRAVO,Drone,3,Yoav Peretz,1354,6.8,Closed
+T-0071,1/17/2026,2/5/2026,Bravo,Radio,3,Yoav Peretz,163,2.7,Closed
+T-0072,6/4/2026,6/7/2026,Alpha,Generator,1,Omer Cohen,1075,2.0,Closed
+T-0073,6/7/2026,6/16/2026,Echo,Night Vision,2,Yoav Peretz,403,3.7,Closed
+T-0074,6/1/2026,6/11/2026,Charlie, radio,3,Lior Azulay,135 USD,3.2,Closed
+T-0075,6/19/2026,6/27/2026,Charlie,Night Vision,3,Dana Levi,468,4.4,Closed
+T-0076,4/2/2026,4/7/2026, echo, generator,2,Dana Levi,909,5.7,Closed
+T-0077,4/21/2026,4/23/2026, echo,Night Vision,1,Noa Mizrahi,$880,3.6,Closed
+T-0078,5/18/2026,,Echo,VEHICLE,1,Maya Biton,"$2,246",14.2,Open
+T-0079,2/5/2026,2/15/2026,Echo,Drone,3,Dana Levi,1752,5.5,Closed
+T-0080,5/18/2026,5/19/2026,Alpha,Generator,1,Lior Azulay,"$1,643",8.6, closed
+T-0081,4/29/2026,5/5/2026,Alpha,Night Vision,2,Noa Mizrahi,937,6.4,Closed
+T-0082,6/21/2026,6/22/2026,Alpha ,Drone,1,Maya Biton,1008,5.7,Closed
+T-0083,2/8/2026,2/14/2026,Charlie,Night Vision,3,Omer Cohen,448,5.4,Closed
+T-0084,1/13/2026,1/24/2026,Echo,Radio ,3,Maya Biton,138,1.4,Closed
+T-0085,4/17/2026,4/18/2026, alpha,RADIO,1,Lior Azulay,235,4.2,CLOSED
+T-0086,1/8/2026,1/16/2026,Bravo,Vehicle,3,Dana Levi,1332,11.5,Closed
+T-0087,5/7/2026,,Alpha,Generator,3,Lior Azulay,526,2.0,Open
+T-0088,1/6/2026,1/8/2026,Echo,Drone,1,Lior Azulay,1031,4.6,Closed
+T-0089,4/19/2026,4/22/2026, charlie,Drone,2,Omer Cohen,4217,9.9,closed
+T-0090,2/15/2026,2/22/2026,Bravo,Night Vision,3,Noa Mizrahi,835,2.2,Closed
+T-0091,3/9/2026,3/19/2026,Echo,Vehicle,3,Yoav Peretz,"$1,783",6.4,closed
+T-0092,4/27/2026,5/3/2026,Bravo,Drone,3,Yoav Peretz,1363,2.2,Closed
+T-0093,4/21/2026,4/29/2026,Alpha,Night Vision,3,Maya Biton,pending,3.3,Closed
+T-0094,3/11/2026,3/13/2026,Charlie,Drone,2,Lior Azulay,817,4.4,Closed
+T-0095,1/3/2026,1/12/2026,Echo,RADIO,3,Yoav Peretz,300,3.2,Closed
+T-0096,1/6/2026,1/18/2026,Alpha,Vehicle ,3,Dana Levi,2197 USD,12.9,Closed
+T-0097,,5/18/2026,Charlie,Generator,1,Noa Mizrahi,851,5.0,Closed
+T-0098,1/8/2026,1/9/2026, bravo, generator,1,Omer Cohen,1155 USD,6.6,Closed
+T-0099,1/26/2026,2/6/2026,Delta, drone,3,Yoav Peretz,1236,4.6,Closed
+T-0100,3/28/2026,4/2/2026,Echo,Drone,2,Dana Levi,1042,3.8,Closed
+T-0101,1/26/2026,2/6/2026,Alpha,Night Vision,3,Lior Azulay,793,3.4,Closed
+T-0102,3/22/2026,3/26/2026,Alpha,Vehicle,2,Noa Mizrahi,279,13.4,Closed
+T-0103,4/29/2026,5/5/2026,Bravo,Drone,3,Maya Biton,1225,5.8,Closed
+T-0104,4/12/2026,4/19/2026,Bravo,Night Vision,3,Yoav Peretz,974,1.8,Closed
+T-0105,3/17/2026,3/18/2026,Charlie,Radio,1,Lior Azulay,720,2.0,Closed
+T-0106,5/19/2026,5/30/2026,Delta, radio,3,Dana Levi,$176,2.5,Closed
+T-0107,4/4/2026,4/7/2026,Bravo,Generator,1,Maya Biton,1254,5.8, closed
+T-0108,4/14/2026,4/18/2026, echo,Radio ,3,Maya Biton,201,2.3,Closed
+T-0109,3/8/2026,3/14/2026,ECHO,Generator,3,Omer Cohen,pending,7.3,Closed 
+T-0109,3/8/2026,3/14/2026,ECHO,Generator,3,Omer Cohen,pending,7.3,Closed 
+T-0110,5/5/2026,5/9/2026,alpha,Generator,3,Lior Azulay,910,5.1,Closed
+T-0111,1/10/2026,1/16/2026,Charlie,RADIO,2,Noa Mizrahi,$159,2.5,Closed
+T-0112,1/28/2026,,Alpha,Radio,2,Omer Cohen,176,2.4,Open 
+T-0113,1/5/2026,1/11/2026,Echo,Drone,2,Maya Biton,471,4.8,Closed
+T-0114,5/14/2026,5/23/2026, bravo,Radio,3,Lior Azulay,210,2.0,Closed
+T-0115,3/15/2026,3/18/2026,Charlie,Night Vision,2,Noa Mizrahi,278,5.3,Closed
+T-0116,4/14/2026,4/24/2026,Delta, generator,3,Yoav Peretz,898,5.0, closed
+T-0117,5/27/2026,6/10/2026,Echo,Generator,3,Dana Levi,939 USD,7.6,Closed
+T-0118,4/13/2026,4/15/2026,Delta,generator,1,Maya Biton,pending,3.5,Closed
+T-0118,4/13/2026,4/15/2026,Delta,generator,1,Maya Biton,pending,3.5,Closed
+T-0119,1/2/2026,1/7/2026,Bravo, night vision,2,Lior Azulay,914,3.5,closed
+T-0120,1/9/2026,1/12/2026,Bravo,Vehicle,1,Omer Cohen,"$1,101",10.7, closed
+T-0121,6/21/2026,6/25/2026, echo,VEHICLE,3,Yoav Peretz,2218,14.1,Closed
+T-0122,3/21/2026,3/26/2026,Echo ,Radio,3,Noa Mizrahi,198 USD,2.8,Closed
+T-0123,3/11/2026,3/19/2026,Delta ,Radio,3,Yoav Peretz,114,0.5,Closed
+T-0124,3/18/2026,3/28/2026,Bravo,DRONE,3,Noa Mizrahi,873,3.2,Closed
+T-0125,4/21/2026,4/24/2026,Bravo,Radio,1,Lior Azulay,28 USD,1.0,Closed
+T-0126,1/24/2026,1/29/2026,Bravo, drone,2,Yoav Peretz,675,2.4,Closed
+T-0127,1/25/2026,2/3/2026,Charlie,Vehicle,2,Yoav Peretz,$652,11.7,Closed
+T-0128,4/16/2026,4/19/2026,Alpha,Radio,3,Noa Mizrahi,$246,2.0,Closed
+T-0129,5/20/2026,5/22/2026,Charlie,Night Vision,2,Noa Mizrahi,728,3.4,Closed
+T-0130,6/5/2026,6/9/2026, bravo,DRONE,2,Dana Levi,1463,4.1,Closed
+T-0131,3/21/2026,4/1/2026,Charlie,Night Vision,3,Noa Mizrahi,909,3.4, closed
+T-0132,1/10/2026,1/22/2026,Bravo,Generator,3,Lior Azulay,$832,5.3,Closed
+T-0133,2/15/2026,2/16/2026,Charlie,Radio,1,Noa Mizrahi,$102,1.4,Closed
+T-0134,5/11/2026,,Charlie,Radio,2,Noa Mizrahi,137,2.3,Closed
+T-0135,3/24/2026,4/1/2026,Bravo,NIGHT VISION,1,Noa Mizrahi,1760,4.5,Closed
+T-0136,4/17/2026,4/26/2026,ALPHA,Generator,3,Omer Cohen,1095,7.4,Closed
+T-0137,4/26/2026,5/5/2026,BRAVO, night vision,2,Yoav Peretz,369,3.2,Closed
+T-0138,3/1/2026,3/10/2026,Charlie,Radio,2,Dana Levi,100,4.7,Closed
+T-0139,5/11/2026,5/14/2026,Charlie,Night Vision,3,Dana Levi,545,5.4,Closed
+T-0140,2/17/2026,2/28/2026, charlie,Radio ,3,Dana Levi,254,4.6,Closed
+T-0141,5/5/2026,5/10/2026,Echo,Night Vision ,2,Dana Levi,692,6.1,Closed
+T-0142,1/3/2026,1/10/2026,Charlie,Generator,2,Yoav Peretz,217,5.0,Closed
+T-0143,5/7/2026,,Delta,VEHICLE,2,Lior Azulay,1819,7.3,Open
+T-0144,2/5/2026,2/9/2026,Bravo,Generator,2,Omer Cohen,1118,3.1, closed
+T-0145,6/27/2026,7/4/2026,Delta,Generator,3,Noa Mizrahi,1747,7.2,Closed
+T-0146,3/13/2026,3/18/2026,Echo,Radio,2,Yoav Peretz,138,3.0,Closed
+T-0147,5/4/2026,5/8/2026,Delta,Night Vision ,3,Noa Mizrahi,769,4.5,Closed
+T-0148,2/27/2026,3/2/2026,Echo,Drone,2,Dana Levi,1582,2.5,closed
+T-0149,2/1/2026,2/8/2026,Bravo,Generator,3,Omer Cohen,$323,3.7,Closed
+T-0150,3/16/2026,3/20/2026,Echo,Drone,3,Noa Mizrahi,724,4.5,Closed
+T-0151,2/6/2026,,Alpha,Night Vision,3,Lior Azulay,861,1.8,Open
+T-0152,6/6/2026,6/8/2026,Charlie,Vehicle,2,Lior Azulay,2290,10.7,Closed
+T-0153,5/11/2026,5/14/2026,Alpha,Generator,1,Lior Azulay,781 USD,8.2,closed
+T-0154,1/13/2026,1/16/2026,Charlie,Vehicle,2,Omer Cohen,1464,15.5,Closed
+T-0155,1/1/2026,1/6/2026,Alpha,Night Vision,2,Maya Biton,864,5.3,Closed
+T-0156,1/21/2026,1/27/2026,Charlie,Vehicle,2,Noa Mizrahi,2268,5.2,closed
+T-0157,2/19/2026,2/22/2026,Echo,Radio,1,Lior Azulay,412,1.5,Closed
+T-0157,2/19/2026,2/22/2026,Echo,Radio,1,Lior Azulay,412,1.5,Closed
+T-0158,1/14/2026,1/19/2026,Alpha,Generator ,2,Yoav Peretz,387,4.6,Closed
+T-0159,5/2/2026,5/10/2026, echo, night vision,3,Noa Mizrahi,2112,2.2,Closed 
+T-0160,3/25/2026,3/28/2026,Delta, radio,2,Noa Mizrahi,291,3.1,CLOSED
+T-0161,2/4/2026,2/7/2026,Bravo,Generator,2,Lior Azulay,1074,5.7,Closed
+T-0162,1/6/2026,1/15/2026,Charlie,Vehicle,3,Yoav Peretz,975,14.1,Closed
+T-0163,1/23/2026,,Delta,Generator,3,Omer Cohen,1210,5.7,Open
+T-0164,3/3/2026,3/13/2026,Charlie,Drone,3,Maya Biton,1127 USD,4.0,Closed
+T-0165,5/28/2026,6/2/2026,Bravo,Radio,2,Lior Azulay,183,3.9,CLOSED
+T-0166,6/12/2026,6/18/2026,Charlie,vehicle,3,Omer Cohen,1526,5.2,Closed
+T-0167,1/31/2026,2/11/2026,Charlie, generator,3,Dana Levi,1217,7.7,Closed
+T-0168,4/17/2026,4/23/2026,Echo,Radio,2,Dana Levi,138,1.7,CLOSED
+T-0169,2/17/2026,2/22/2026,Bravo,Generator,2,Dana Levi,550,3.2,Closed 
+T-0170,2/5/2026,2/6/2026,Delta,Night Vision,1,Dana Levi,579,4.7,Closed
+T-0171,6/18/2026,,Echo,Vehicle,3,Maya Biton,1405,13.6,Open
+T-0172,5/25/2026,6/7/2026, echo,Radio,3,Yoav Peretz,$182,3.2,Closed
+T-0173,1/8/2026,1/18/2026,Charlie,Vehicle,3,Maya Biton,1682,4.3,Closed
+T-0174,2/12/2026,,Charlie,Radio,3,Noa Mizrahi,113,2.8,Open
+T-0175,4/15/2026,,Charlie,Generator,2,Yoav Peretz,1310,5.2,Open
+T-0176,5/26/2026,5/31/2026,Bravo,Drone,3,Noa Mizrahi,841,3.3,Closed
+T-0177,6/27/2026,7/5/2026,Bravo,Vehicle,3,Noa Mizrahi,$748,2.3,Closed
+T-0178,3/15/2026,3/16/2026,Delta,Generator,1,Omer Cohen,973,6.8,Closed
+T-0179,1/20/2026,1/17/2026,Alpha,Night Vision,3,Omer Cohen,719 USD,5.4, closed
+T-0180,6/10/2026,6/23/2026, alpha,RADIO,3,Yoav Peretz,$128,2.5,Closed
+T-0181,4/21/2026,4/29/2026,Alpha,Vehicle,3,Dana Levi,pending,9.0,Closed
+T-0182,1/10/2026,1/17/2026,Echo,NIGHT VISION,3,Omer Cohen,868,,Closed
+T-0183,1/9/2026,,Bravo,Radio ,2,Dana Levi,165,2.4,Open
+T-0184,6/30/2026,7/5/2026, charlie,Drone,3,Omer Cohen,1307,2.9,Closed
+T-0185,2/4/2026,2/8/2026,Bravo,Drone,2,Lior Azulay,997,4.3,Closed
+T-0186,6/14/2026,6/25/2026,Alpha,radio,3,Noa Mizrahi,165,2.8,Closed 
+T-0187,5/26/2026,6/2/2026,Charlie,Radio ,3,Omer Cohen,143 USD,3.1,Closed
+T-0188,3/4/2026,3/7/2026,Delta,Radio ,1,Maya Biton,152,0.8,Closed
+T-0189,2/6/2026,2/10/2026,Bravo,Radio,3,Noa Mizrahi,172,2.7, closed
+T-0190,4/19/2026,4/24/2026,Charlie,Drone,2,Dana Levi,1696,4.1,Closed
+T-0191,1/14/2026,,Charlie,Vehicle,3,Yoav Peretz,650,7.7,Open
+T-0191,1/14/2026,,Charlie,Vehicle,3,Yoav Peretz,650,7.7,Open
+T-0192,6/1/2026,,Echo,Radio ,3,Dana Levi,144,3.8,Open
+T-0193,6/1/2026,, alpha,Night Vision,2,Lior Azulay,619,3.0,Open
+T-0193,6/1/2026,, alpha,Night Vision,2,Lior Azulay,619,3.0,Open
+T-0194,3/17/2026,3/19/2026,Charlie,RADIO,1,Lior Azulay,$188,2.1,Closed
+T-0195,3/26/2026,4/2/2026,Delta,Radio,2,Yoav Peretz,,2.7, closed
+T-0196,6/15/2026,6/19/2026,ALPHA,Night Vision ,3,Lior Azulay,0,0.5,Closed
+T-0197,5/28/2026,6/4/2026,Bravo,Radio,3,Maya Biton,$144,3.0,Closed
+T-0198,4/20/2026,,Alpha,Radio,3,Omer Cohen,90,2.0,Open
+T-0199,4/8/2026,4/16/2026,Alpha,RADIO,3,Maya Biton,108,1.2,Closed
+T-0200,5/8/2026,5/10/2026,Bravo,Drone,1,Dana Levi,1453,1.8, closed
+T-0201,4/5/2026,4/12/2026, echo,Radio,3,Noa Mizrahi,49 USD,0.7,Closed
+T-0202,2/25/2026,3/3/2026,charlie,Night Vision,2,Noa Mizrahi,647,6.5,Closed
+T-0203,6/15/2026,6/18/2026,ALPHA,Radio,3,Maya Biton,197,1.4,Closed
+T-0204,4/16/2026,4/27/2026,Charlie,Radio,3,Lior Azulay,231,2.2,Closed
+T-0205,1/2/2026,1/6/2026,Alpha,Generator,2,Noa Mizrahi,1357,4.1,Closed
+T-0206,5/22/2026,5/25/2026,Delta,Generator,2,Noa Mizrahi,322,5.4,Closed
+T-0207,3/6/2026,3/18/2026,Charlie,Generator,3,Omer Cohen,1623,7.3,Closed
+T-0208,6/12/2026,6/19/2026,Alpha,Radio,2,Noa Mizrahi,186,3.7,closed
+T-0209,6/4/2026,6/8/2026,Bravo,Night Vision,2,Omer Cohen,289 USD,1.6, closed
+T-0210,1/3/2026,1/6/2026,Charlie,radio,1,Maya Biton,88,4.1,Closed
+T-0211,6/28/2026,7/4/2026,Delta,Radio,2,Omer Cohen,175,1.8,Closed 
+T-0212,6/1/2026,6/9/2026,Alpha,Generator,3,Maya Biton,881,7.3,Closed
+T-0213,3/18/2026,3/27/2026,Charlie,Vehicle,2,Yoav Peretz,2256,5.7,Closed
+T-0214,4/27/2026,,Echo,Generator,2,Lior Azulay,768,8.5,Open 
+T-0215,1/22/2026,1/30/2026,ECHO, radio,2,Lior Azulay,203,3.0,Closed
+T-0216,2/1/2026,2/3/2026,Charlie, vehicle,1,Noa Mizrahi,"$1,530",14.2, closed
+T-0216,2/1/2026,2/3/2026,Charlie, vehicle,1,Noa Mizrahi,"$1,530",14.2, closed
+T-0217,5/16/2026,5/23/2026,Delta,Night Vision,2,Lior Azulay,513,5.1,Closed
+T-0218,3/11/2026,,BRAVO,NIGHT VISION,3,Dana Levi,pending,5.1,Open
+T-0219,2/9/2026,2/11/2026,Charlie,GENERATOR,2,Maya Biton,$849,8.9,Closed
+T-0220,4/29/2026,5/11/2026,Charlie,Generator,3,Maya Biton,901,5.2,Closed
+T-0221,5/13/2026,5/19/2026,Echo,RADIO,1,Yoav Peretz,168,5.0,Closed
+T-0222,3/25/2026,4/4/2026,Alpha,Radio,2,Yoav Peretz,122,3.9,Closed
+T-0223,2/21/2026,2/27/2026,Bravo,Radio,2,Noa Mizrahi,$117,2.9,CLOSED
+T-0224,4/16/2026,4/20/2026,Alpha,Night Vision,3,Maya Biton,730,1.3,Closed
+T-0225,1/15/2026,1/19/2026,Echo,RADIO,1,Yoav Peretz,$233,2.9,closed
+T-0226,6/7/2026,6/18/2026, charlie,Night Vision,3,Omer Cohen,1040,3.7,Closed 
+T-0226,6/7/2026,6/18/2026, charlie,Night Vision,3,Omer Cohen,1040,3.7,Closed 
+T-0227,3/25/2026,3/31/2026,Delta,Radio,2,Noa Mizrahi,42 USD,0.8,Closed
+T-0228,1/19/2026,1/21/2026,Bravo,Radio,1,Omer Cohen,69,1.3,Closed
+T-0229,1/31/2026,2/4/2026,Echo,generator,2,Omer Cohen,655 USD,8.7,Closed
+T-0230,6/30/2026,7/3/2026,charlie,Generator,2,Lior Azulay,1153,5.5,Closed
+T-0231,1/24/2026,1/25/2026,Echo,RADIO,1,Dana Levi,186,1.0,Closed
+T-0232,1/22/2026,2/1/2026,Charlie,Night Vision,3,Maya Biton,857,4.7,Closed
+T-0233,5/18/2026,5/21/2026,Charlie,Vehicle,3,Dana Levi,1351 USD,7.2,closed
+T-0234,3/22/2026,3/26/2026,charlie,Generator ,2,Dana Levi,1041,7.5,Closed
+T-0235,6/26/2026,6/28/2026,alpha,Radio,2,Omer Cohen,160,1.6,Closed
+T-0236,5/6/2026,5/16/2026,Bravo,Vehicle ,3,Omer Cohen,795,13.8,Closed
+T-0237,1/5/2026,1/12/2026,Echo,Radio,3,Omer Cohen,133,3.1,Closed
+T-0238,3/20/2026,3/22/2026,Charlie,Generator,1,Maya Biton,598,3.7,Closed
+T-0239,1/4/2026,1/9/2026,Charlie,Radio,2,Omer Cohen,109,3.1,CLOSED
+T-0240,1/21/2026,2/2/2026,Echo,Radio,3,Noa Mizrahi,194 USD,2.0,Closed
+T-0241,5/28/2026,6/1/2026,delta,Night Vision,3,Noa Mizrahi,516 USD,6.0,CLOSED
+T-0242,3/25/2026,4/6/2026,Charlie,Generator,3,Noa Mizrahi,996,6.5,Closed
+T-0243,3/17/2026,3/24/2026, charlie,Radio,3,Maya Biton,210 USD,2.5,Closed
+T-0244,3/21/2026,3/25/2026,Alpha,Radio,3,Dana Levi,85,1.0,Closed
+T-0245,3/5/2026,3/8/2026,Bravo,Drone,2,Lior Azulay,1015,2.5,Closed
+T-0246,1/20/2026,1/23/2026,Alpha,Generator,2,Lior Azulay,$562,6.0,Closed
+T-0247,5/3/2026,5/8/2026,Charlie,Vehicle,2,Noa Mizrahi,986,9.1, closed
+T-0248,1/20/2026,1/18/2026,Bravo,Vehicle,2,Lior Azulay,1831 USD,1.8,Closed
+T-0249,3/4/2026,3/6/2026,Echo,Radio,2,Dana Levi,140,3.0,Closed
+T-0250,1/17/2026,1/20/2026,Bravo,Radio,2,Dana Levi,46,2.6,Closed
+T-0251,3/22/2026,3/30/2026,Echo,Generator,3,Dana Levi,937 USD,2.0,Closed
+T-0252,4/14/2026,4/15/2026,Bravo,Generator,1,Maya Biton,$796,7.9,Closed
+T-0253,1/30/2026,2/2/2026,Charlie,Generator,3,Omer Cohen,607,4.2,Closed
+T-0254,5/21/2026,5/24/2026,Charlie,Radio,2,Omer Cohen,114,75,Closed
+T-0255,6/20/2026,6/24/2026,Charlie,Radio,1,Yoav Peretz,191,4.1,Closed
+T-0256,5/18/2026,5/25/2026,Delta,Night Vision,3,Lior Azulay,pending,5.7,Closed
+T-0257,5/6/2026,5/11/2026,Alpha,Drone,2,Lior Azulay,695,3.0,Closed
+T-0258,4/17/2026,4/25/2026,Charlie,Drone,2,Lior Azulay,1860,0.5, closed
+T-0259,5/22/2026,5/28/2026,Echo,Drone ,3,Noa Mizrahi,1352,3.8,Closed
+T-0260,5/22/2026,5/25/2026,Charlie,Night Vision,1,Lior Azulay,946 USD,2.8,closed
+T-0261,2/12/2026,2/17/2026,Delta,Radio,3,Dana Levi,227,2.8,Closed
+T-0262,1/4/2026,1/7/2026,Charlie ,Radio,2,Dana Levi,$99,1.9, closed
+T-0263,3/27/2026,4/7/2026,Alpha,Vehicle,3,Dana Levi,"$1,823",5.3, closed
+T-0264,3/31/2026,4/3/2026,Delta,Radio,2,Omer Cohen,358,2.3,Closed
+T-0265,2/19/2026,2/28/2026,Alpha,Radio,3,Dana Levi,200 USD,2.9,Closed
+T-0266,6/25/2026,6/28/2026,Delta,Night Vision,1,Maya Biton,305,6.0,Closed
+T-0267,5/20/2026,5/24/2026,Echo,Drone,2,Omer Cohen,,3.6,Closed
+T-0268,3/17/2026,3/20/2026,Alpha,vehicle,2,Omer Cohen,1407,13.3, closed
+T-0269,1/6/2026,,Bravo,Generator,2,Noa Mizrahi,206,2.1,Open
+T-0270,3/15/2026,3/19/2026,CHARLIE,RADIO,1,Yoav Peretz,146,2.6,Closed
+T-0271,3/8/2026,3/10/2026,Echo,Night Vision,1,Dana Levi,-40,5.8,Closed
+T-0272,5/18/2026,5/19/2026,Bravo,Night Vision,1,Lior Azulay,$414,4.8,Closed
+T-0273,3/30/2026,4/10/2026,Delta,Drone,3,Maya Biton,969 USD,5.0,Closed 
+T-0274,4/9/2026,4/14/2026,Charlie,Vehicle,2,Yoav Peretz,1475,17.0,Closed
+T-0275,5/2/2026,5/9/2026,Alpha,Generator,3,Lior Azulay,$618,6.5,Closed
+T-0276,6/28/2026,7/4/2026,Delta,Vehicle,2,Lior Azulay,914 USD,8.4,Closed
+T-0277,2/28/2026,3/7/2026,Bravo,night vision,3,Noa Mizrahi,$782,2.7,Closed
+T-0278,4/26/2026,5/5/2026,delta,Vehicle,3,Maya Biton,1158,11.5,Closed
+T-0279,5/8/2026,5/13/2026,Bravo,Radio,2,Lior Azulay,177,0.5,Closed
+T-0280,4/25/2026,4/29/2026,CHARLIE,Radio,2,Maya Biton,364,3.7,Closed
+T-0281,5/26/2026,,Echo,Vehicle,3,Dana Levi,1802,13.4,Open
+T-0282,4/17/2026,4/19/2026,charlie,Night Vision,1,Maya Biton,759 USD,4.3,Closed
+T-0283,2/10/2026,2/16/2026,Charlie,Radio,1,Yoav Peretz,120,3.5,Closed
+T-0284,2/16/2026,3/1/2026,Alpha,GENERATOR,3,Yoav Peretz,$999,4.9,Closed
+T-0285,4/2/2026,4/7/2026, alpha,Radio,2,Noa Mizrahi,100,2.5, closed
+T-0286,5/17/2026,5/20/2026,Delta,Generator ,3,Dana Levi,566,4.2,Closed
+T-0287,1/7/2026,1/10/2026,Alpha,Drone,1,Noa Mizrahi,1278,6.8,Closed
+T-0288,5/22/2026,5/27/2026,Charlie,Generator,2,Lior Azulay,"$1,251",6.7,Closed
+T-0289,6/12/2026,6/17/2026,Echo,Vehicle,2,Noa Mizrahi,1870,8.2, closed
+T-0290,6/12/2026,6/13/2026,Bravo,Generator,1,Maya Biton,$807,10.8,Closed
+T-0291,1/5/2026,1/13/2026,Charlie,Generator,2,Omer Cohen,738,4.0,Closed
+T-0292,4/10/2026,4/12/2026,Echo,Radio,1,Maya Biton,62,4.4,closed
+T-0293,5/30/2026,6/13/2026,Bravo,Radio,3,Yoav Peretz,121,2.5,closed
+T-0294,6/18/2026,,Charlie,Vehicle,2,Yoav Peretz,1220,12.7,Open
+T-0295,4/7/2026,4/8/2026,Charlie,Vehicle,1,Lior Azulay,758,12.4,Closed
+T-0296,4/24/2026,5/8/2026,Bravo,Radio,3,Yoav Peretz,149,2.8,Closed
+T-0297,4/24/2026,,Alpha,radio,1,Noa Mizrahi,$113,0.7,Open
+T-0298,3/1/2026,3/5/2026,Echo,Radio,3,Omer Cohen,91,2.7,Closed
+T-0299,2/12/2026,2/24/2026,Echo,drone,3,Dana Levi,1631,5.4,Closed
+T-0300,4/28/2026,5/9/2026,Echo,Vehicle,3,Yoav Peretz,1695,8.8,Closed
+T-0301,2/6/2026,2/8/2026,Delta,Vehicle,1,Maya Biton,"$1,194",9.0,Closed
+T-0302,1/18/2026,1/29/2026,charlie,Radio,3,Noa Mizrahi,19 USD,2.9, closed
+T-0303,4/11/2026,4/16/2026, delta, radio,1,Yoav Peretz,184,2.6,Closed
+T-0304,2/3/2026,2/11/2026,Alpha,Drone,3,Omer Cohen,760,5.0,Closed
+T-0305,4/8/2026,4/18/2026,Echo, radio,3,Lior Azulay,124,3.0,Closed
+T-0306,4/31/2026,6/25/2026,Alpha,Drone,3,Lior Azulay,785,3.2,Closed 
+T-0307,4/2/2026,4/7/2026,Charlie,Vehicle ,3,Dana Levi,1347,9.2,Closed
+T-0308,1/29/2026,2/5/2026,Charlie,Radio,3,Noa Mizrahi,pending,2.4,Closed
+T-0309,5/12/2026,5/18/2026,Bravo,Vehicle,3,Omer Cohen,920 USD,12.0,Closed
+T-0310,2/9/2026,2/11/2026,Alpha,Radio,2,Noa Mizrahi,202,2.1,Closed
+T-0311,6/5/2026,6/12/2026,Charlie,Vehicle,3,Yoav Peretz,"$1,719",15.8,Closed
+T-0312,1/11/2026,,Delta,Radio,2,Maya Biton,158,1.8,Open
+T-0313,6/15/2026,6/24/2026,BRAVO,Vehicle,3,Dana Levi,1813 USD,2.3,Closed 
+T-0314,5/6/2026,5/12/2026,echo,Radio,2,Noa Mizrahi,125 USD,1.9,Closed
+T-0315,4/15/2026,4/19/2026,Charlie,Radio,3,Maya Biton,101,3.0,Closed
+T-0316,6/15/2026,6/19/2026,Delta,Vehicle,3,Dana Levi,841,6.4,CLOSED
+T-0317,3/18/2026,,Bravo,Generator,3,Omer Cohen,714,3.5,Open
+T-0318,1/18/2026,1/21/2026,Alpha,Drone,1,Dana Levi,1013,8.2,Closed
+T-0319,6/17/2026,6/20/2026,Charlie,Vehicle ,3,Noa Mizrahi,1299,11.6,Closed
+T-0320,3/29/2026,4/4/2026,Delta,Radio,1,Yoav Peretz,81 USD,2.2,CLOSED
+T-0321,2/1/2026,2/7/2026,Bravo,Vehicle,1,Yoav Peretz,2261,7.3,Closed
+T-0322,1/10/2026,1/11/2026,CHARLIE,Night Vision,1,Noa Mizrahi,782,4.0,Closed
+T-0323,4/6/2026,4/9/2026,Charlie,Radio,3,Lior Azulay,$185,3.2,Closed
+T-0324,3/3/2026,3/7/2026,Charlie ,Generator,2,Omer Cohen,1058,2.4,Closed
+T-0325,6/29/2026,7/5/2026,DELTA, radio,3,Omer Cohen,164,2.7,Closed
+T-0326,5/14/2026,5/18/2026,Delta,Vehicle,2,Omer Cohen,"$1,741",6.7,Closed
+T-0327,4/20/2026,4/28/2026,Alpha ,Night Vision,3,Dana Levi,834,4.0,Closed
+T-0328,3/26/2026,4/3/2026,Charlie,Radio,2,Lior Azulay,188,3.6,Closed 
+T-0329,2/13/2026,2/16/2026,Echo,Vehicle,2,Dana Levi,1426,16.0,Closed
+T-0330,4/26/2026,4/29/2026,Echo,Vehicle,2,Noa Mizrahi,155,11.9,Closed
+T-0331,1/29/2026,1/31/2026,Alpha,GENERATOR,2,Dana Levi,891,4.2,Closed
+T-0332,3/10/2026,3/12/2026,Bravo,Vehicle,2,Noa Mizrahi,"$1,996",10.7,Closed
+T-0333,3/16/2026,,Charlie,Vehicle,3,Yoav Peretz,2327,12.1,Open 
+T-0334,1/17/2026,1/23/2026,Charlie,Generator,3,Lior Azulay,977 USD,8.5,Closed
+T-0335,3/15/2026,3/17/2026,Echo,Vehicle,1,Omer Cohen,2162,7.2,Closed
+T-0336,2/16/2026,3/4/2026,Alpha,Radio,3,Yoav Peretz,96,2.1,Closed
+T-0337,5/18/2026,5/19/2026,Alpha,Drone,1,Noa Mizrahi,"$2,812",2.8,Closed
+T-0338,4/6/2026,4/16/2026, bravo,Night Vision,3,Yoav Peretz,1136,4.9,Closed
+T-0339,3/9/2026,3/14/2026,Echo,Drone,3,Lior Azulay,1157,4.4,Closed
+T-0340,3/8/2026,3/16/2026,Charlie,Radio,3,Yoav Peretz,106,2.3,Closed
+T-0341,4/23/2026,4/29/2026,Delta,Radio,3,Dana Levi,218 USD,1.6, closed
+T-0342,5/26/2026,5/30/2026,Echo ,Vehicle,2,Dana Levi,1692,3.4,Closed
+T-0343,4/17/2026,4/22/2026,Bravo,Night Vision,2,Yoav Peretz,83,3.8,Closed
+T-0344,3/15/2026,3/18/2026,Charlie,Radio,1,Noa Mizrahi,180,2.6, closed
+T-0345,2/7/2026,2/9/2026,Bravo,Radio,1,Noa Mizrahi,166,2.3,Closed
+T-0346,5/2/2026,5/12/2026,Echo,Generator,3,Maya Biton,1418,4.0,Closed
+T-0347,2/27/2026,2/28/2026,Bravo,Night Vision,1,Lior Azulay,729 USD,5.7,Closed
+T-0348,6/18/2026,6/30/2026,Bravo,Drone,3,Omer Cohen,"$1,253",3.0,Closed
+T-0349,1/6/2026,1/13/2026,Delta,Generator,3,Lior Azulay,1428,8.5,Closed
+T-0350,1/19/2026,1/21/2026,Charlie,Generator,1,Noa Mizrahi,915,4.7,Closed
+T-0351,4/12/2026,4/14/2026,Bravo ,Generator,2,Lior Azulay,$319,3.6,Closed
+T-0351,4/12/2026,4/14/2026,Bravo ,Generator,2,Lior Azulay,$319,3.6,Closed
+T-0352,2/21/2026,3/3/2026,Delta,Radio,3,Yoav Peretz,123,2.2,Closed
+T-0353,6/10/2026,6/11/2026, delta,Radio,1,Lior Azulay,$131,2.6, closed
+T-0354,3/22/2026,4/3/2026,Bravo,Radio,3,Yoav Peretz,128,2.3,Closed
+T-0355,4/23/2026,5/2/2026,Echo,generator,2,Yoav Peretz,$669,5.5,Closed
+T-0356,3/25/2026,3/26/2026, bravo,Vehicle,1,Lior Azulay,"$1,496",7.0,Closed 
+T-0357,4/10/2026,,Alpha,Generator,1,Noa Mizrahi,pending,7.5,Open
+T-0358,6/19/2026,6/20/2026,Charlie,Night Vision,1,Lior Azulay,646,4.1,Closed
+T-0359,1/29/2026,2/8/2026,Echo,Drone,3,Maya Biton,968,6.3,CLOSED
+T-0360,5/6/2026,5/12/2026,Charlie,Generator,2,Dana Levi,800,6.0,Closed
+T-0361,5/9/2026,5/11/2026,Charlie,Radio ,2,Lior Azulay,73,1.2,Closed
+T-0362,5/31/2026,6/10/2026,Bravo,Generator ,2,Yoav Peretz,429,7.5,Closed
+T-0363,2/18/2026,,Alpha,Generator,2,Yoav Peretz,875,8.5,Open
+T-0364,6/25/2026,7/1/2026,Charlie,radio,3,Omer Cohen,157,2.3,Closed
+T-0365,2/28/2026,3/8/2026,Delta,Night Vision,2,Yoav Peretz,10,1.3,Closed
+T-0366,5/13/2026,5/15/2026,Alpha,Night Vision,2,Dana Levi,1043,3.6,Closed
+T-0367,4/3/2026,4/5/2026,Bravo,Night Vision,2,Noa Mizrahi,334,0.9,Closed
+T-0368,2/21/2026,3/4/2026,Charlie,generator,3,Dana Levi,$762,7.6,Closed
+T-0369,6/25/2026,6/28/2026,Bravo,Generator,2,Omer Cohen,1151,7.9, closed
+T-0370,4/11/2026,,Charlie,Night Vision,2,Lior Azulay,667 USD,4.8,Open
+T-0371,4/7/2026,4/16/2026,Delta,Night Vision,3,Noa Mizrahi,1070,2.2,closed
+T-0372,1/13/2026,1/21/2026,Alpha,Vehicle,3,Yoav Peretz,1051,7.3,Closed 
+T-0373,3/30/2026,4/3/2026,Charlie,Radio,3,Lior Azulay,$169,4.2,Closed
+T-0374,2/20/2026,3/2/2026,Echo,Vehicle,3,Noa Mizrahi,2927,8.3,Closed
+T-0375,4/22/2026,4/28/2026,Bravo ,Generator,1,Yoav Peretz,1104,5.3,Closed
+T-0376,3/29/2026,4/2/2026,Echo,Drone,2,Maya Biton,1407,8.0,Closed
+T-0377,6/29/2026,7/2/2026,Charlie, radio,1,Noa Mizrahi,$51,3.0,Closed
+T-0378,3/5/2026,3/7/2026,Alpha,Generator,1,Noa Mizrahi,443,4.6,Closed
+T-0379,2/12/2026,2/23/2026,Charlie,Vehicle,2,Yoav Peretz,1409,2.7,Closed
+T-0380,5/12/2026,5/21/2026,Delta,Radio,3,Omer Cohen,258,2.5,Closed
+T-0381,3/21/2026,3/27/2026,Charlie,Drone,1,Yoav Peretz,289,3.1,Closed
+T-0382,3/27/2026,3/30/2026,Echo,Night Vision,2,Dana Levi,1050,1.7,Closed
+T-0383,3/17/2026,3/23/2026,DELTA,Radio,2,Maya Biton,$235,3.6,Closed
+T-0383,3/17/2026,3/23/2026,DELTA,Radio,2,Maya Biton,$235,3.6,Closed
+T-0384,3/2/2026,3/11/2026,Echo,Radio,2,Yoav Peretz,69,4.1,Closed
+T-0385,6/27/2026,7/3/2026,Bravo,Radio,3,Dana Levi,$158,3.9,Closed
+T-0386,6/14/2026,6/26/2026,Delta ,Radio,3,Lior Azulay,93,3.0,Closed
+T-0387,2/19/2026,2/22/2026,Bravo,Drone,1,Noa Mizrahi,713,3.9,Closed
+T-0388,1/7/2026,1/12/2026,Bravo,Drone,2,Maya Biton,1400,4.3,Closed
+T-0389,1/20/2026,,ALPHA,Drone,1,Maya Biton,"$1,413",3.4,Open
+T-0390,3/14/2026,3/16/2026,Delta,Radio ,2,Maya Biton,pending,4.6,Closed
+T-0391,2/1/2026,2/7/2026,Charlie,Generator,3,Yoav Peretz,944,0.8,Closed
+T-0392,3/17/2026,3/21/2026,Charlie,Generator,2,Lior Azulay,519,2.2,Closed
+T-0393,2/2/2026,2/12/2026,Delta,Night Vision,3,Noa Mizrahi,531,3.1,Closed
+T-0393,2/2/2026,2/12/2026,Delta,Night Vision,3,Noa Mizrahi,531,3.1,Closed
+T-0394,4/17/2026,4/18/2026,Charlie,Radio,1,Noa Mizrahi,110,1.0,Closed 
+T-0395,6/2/2026,6/11/2026,Alpha, night vision,3,Yoav Peretz,707,2.5,Closed
+T-0396,3/9/2026,3/11/2026,Echo,Radio,1,Noa Mizrahi,320,2.3, closed
+T-0397,2/1/2026,2/2/2026,Charlie,Vehicle,1,Lior Azulay,1528,11.2,CLOSED
+T-0398,6/7/2026,6/8/2026,Bravo,Radio,1,Maya Biton,179,1.5,Closed
+T-0399,2/25/2026,3/7/2026,Echo,Radio,2,Yoav Peretz,127,4.5,Closed
+T-0400,5/1/2026,5/6/2026,Echo ,Night Vision,1,Maya Biton,555,4.1,Closed
+T-0401,2/10/2026,2/16/2026,Bravo,Radio,1,Yoav Peretz,59,3.1,Closed
+T-0402,3/12/2026,3/22/2026,DELTA,Radio,3,Lior Azulay,156,0.9,Closed
+T-0403,2/10/2026,2/25/2026,Bravo,Radio,3,Yoav Peretz,201 USD,3.2,Closed
+T-0404,3/28/2026,4/5/2026,Delta,Vehicle,3,Dana Levi,"$2,077",11.8,Closed
+T-0405,2/4/2026,2/16/2026,Delta,Drone,3,Dana Levi,756,5.0,CLOSED
+T-0406,4/8/2026,,Charlie,Vehicle,2,Lior Azulay,1521,9.4,Open
+T-0407,2/28/2026,3/4/2026,Alpha,Radio,3,Noa Mizrahi,50,3.0,Closed
+T-0408,4/8/2026,,Alpha,Radio,1,Yoav Peretz,88,3.3,Open
+T-0409,3/31/2026,4/1/2026, echo,Generator,1,Dana Levi,993,4.1,Closed
+T-0410,5/7/2026,5/10/2026,Alpha,Radio,1,Noa Mizrahi,211,4.3,Closed
+T-0411,6/24/2026,6/29/2026,Bravo,Vehicle,1,Yoav Peretz,"$1,251",11.6,Closed
+T-0412,2/18/2026,2/24/2026,Bravo,Vehicle,2,Omer Cohen,1355 USD,12.3,Closed
+T-0413,1/5/2026,1/8/2026,Bravo,Vehicle,2,Omer Cohen,$635,7.1, closed
+T-0414,5/30/2026,6/1/2026,Charlie,Radio,1,Noa Mizrahi,185,75,Closed
+T-0415,1/8/2026,1/22/2026,Delta, generator,3,Yoav Peretz,$771,0.5,Closed
+T-0416,3/18/2026,3/21/2026,Delta,Radio,1,Maya Biton,108,1.8, closed
+T-0417,6/12/2026,6/23/2026,Delta,Generator,3,Yoav Peretz,694,9.4,Closed
+T-0418,1/3/2026,1/12/2026,Delta,Vehicle,3,Lior Azulay,1532,8.1,Closed
+T-0419,4/4/2026,4/7/2026,Charlie,radio,2,Dana Levi,$137,2.5,Closed
+T-0420,6/28/2026,7/8/2026,Charlie,Generator,3,Dana Levi,557,9.9,Closed
+T-0421,1/9/2026,1/13/2026,Charlie,Vehicle ,3,Noa Mizrahi,2923,14.3,Closed
+T-0422,4/4/2026,4/9/2026,Alpha,Radio,3,Noa Mizrahi,223,1.7,Closed 
+T-0423,13/2/2026,,Delta ,Radio,2,Noa Mizrahi,144,2.7,Open
+T-0424,4/28/2026,4/29/2026,Bravo,Radio,1,Maya Biton,210 USD,4.3,Closed
+T-0425,2/5/2026,2/8/2026,Delta,Radio,3,Lior Azulay,212,1.8,Closed
+T-0426,4/17/2026,4/28/2026,Echo,Radio,3,Dana Levi,190,5.3,CLOSED
+T-0427,2/12/2026,, delta,Radio,2,Dana Levi,$226,3.5,Open
+T-0428,1/1/2026,1/10/2026,Echo,night vision,3,Yoav Peretz,910 USD,6.0,Closed
+T-0429,6/15/2026,6/18/2026,Delta,Vehicle,2,Lior Azulay,1835,8.1,Closed
+T-0430,4/9/2026,4/15/2026,Echo, generator,2,Noa Mizrahi,685,8.4,Closed
+T-0431,2/7/2026,2/22/2026,Charlie,Generator,3,Omer Cohen,$873,6.8,Closed
+T-0432,4/23/2026,,Bravo,Generator,3,Yoav Peretz,132,3.5,Open
+T-0433,6/18/2026,6/28/2026,Bravo,Radio,3,Yoav Peretz,95,2.3,Closed
+T-0434,4/30/2026,5/16/2026,Echo ,Radio ,3,Maya Biton,113,0.5,Closed
+T-0435,4/23/2026,5/1/2026,Charlie,Vehicle,3,Maya Biton,6387 USD,13.0, closed
+T-0436,1/9/2026,1/12/2026,Echo,Radio,2,Lior Azulay,109,3.6,Closed
+T-0437,6/28/2026,7/1/2026,Bravo,Night Vision,1,Omer Cohen,485,4.3,Closed
+T-0438,1/29/2026,2/1/2026,Bravo,Radio,1,Lior Azulay,168,4.0, closed
+T-0439,4/14/2026,4/23/2026,BRAVO,Generator,3,Omer Cohen,1118,5.8,Closed
+T-0440,2/25/2026,3/1/2026,Echo,Vehicle,2,Lior Azulay,1784 USD,7.9,Closed
+T-0441,2/25/2026,2/28/2026, bravo,Radio,2,Yoav Peretz,130,3.3,Closed
+T-0442,6/28/2026,7/7/2026,Echo,Generator ,3,Omer Cohen,1065,8.0,Closed
+T-0443,5/27/2026,,Echo,VEHICLE,3,Dana Levi,1842,10.9,Open
+T-0444,3/15/2026,,Bravo,NIGHT VISION,3,Maya Biton,896,2.3,Open
+T-0445,3/24/2026,3/27/2026,Charlie,Radio,2,Lior Azulay,470,3.2,Closed
+T-0446,3/22/2026,,Alpha,Radio,3,Noa Mizrahi,$121,1.7,OPEN
+T-0447,2/18/2026,2/26/2026,Alpha,Radio,3,Lior Azulay,187,2.2,CLOSED
+T-0448,1/1/2026,1/11/2026,Delta, radio,2,Omer Cohen,120,3.1,Closed
+T-0449,3/11/2026,3/12/2026,Bravo,Radio,1,Lior Azulay,162,3.7,Closed
+T-0450,2/15/2026,, echo,Generator,2,Lior Azulay,727 USD,3.0,Open
+T-0451,6/13/2026,6/18/2026,Alpha,Radio,2,Lior Azulay,77,3.5,Closed
+T-0452,4/1/2026,4/3/2026,Charlie,Generator,1,Noa Mizrahi,226,5.5,Closed
+T-0453,1/10/2026,1/19/2026,BRAVO,DRONE,3,Lior Azulay,"$1,261",3.8,Closed
+T-0454,1/18/2026,1/24/2026,bravo,RADIO,2,Dana Levi,189,3.8,Closed
+T-0455,4/7/2026,4/13/2026,Charlie,Vehicle,2,Dana Levi,1820,11.6,Closed
+T-0456,3/13/2026,3/14/2026,Echo,Vehicle,1,Noa Mizrahi,974,6.3,Closed
+T-0457,2/21/2026,3/2/2026,Delta,generator,3,Lior Azulay,1039,7.4,Closed
+T-0458,5/23/2026,6/1/2026,Charlie,Vehicle,3,Lior Azulay,pending,9.6,closed
+T-0459,3/14/2026,,Charlie,Drone,3,Dana Levi,1007,7.8,Open
+T-0460,2/3/2026,2/6/2026,DELTA,radio,3,Maya Biton,163,2.5,Closed
+T-0461,2/13/2026,2/22/2026,Delta,Night Vision,2,Lior Azulay,708,3.1,Closed
+T-0462,6/18/2026,6/26/2026,Delta,Vehicle,2,Yoav Peretz,1425,9.1,Closed
+T-0463,6/26/2026,6/30/2026,Delta,Vehicle,3,Maya Biton,1590,5.5,Closed
+T-0464,1/31/2026,2/3/2026,Alpha,Drone,1,Dana Levi,647,7.5,Closed
+T-0465,5/16/2026,5/21/2026,Echo,RADIO,2,Lior Azulay,128,2.4, closed
+T-0466,1/1/2026,1/16/2026,Echo,Vehicle ,3,Yoav Peretz,862,4.3,Closed
+T-0467,4/8/2026,4/10/2026,Delta,Night Vision,1,Lior Azulay,$506,4.0, closed
+T-0468,2/14/2026,2/25/2026,Charlie,Radio,3,Yoav Peretz,pending,3.3,Closed
+T-0469,2/24/2026,,Bravo,Vehicle,2,Dana Levi,858,6.9,Open
+T-0470,3/26/2026,,Echo,Radio,2,Omer Cohen,177 USD,1.3, open
+T-0471,4/26/2026,4/30/2026,Charlie,Night Vision,2,Omer Cohen,778,8.9,Closed
+T-0472,6/9/2026,6/20/2026,CHARLIE,Vehicle ,3,Noa Mizrahi,1847 USD,12.2,Closed
+T-0473,4/16/2026,4/20/2026,Echo,Night Vision,2,Maya Biton,582,2.6,Closed
+T-0474,6/25/2026,7/4/2026,Echo,Night Vision,3,Omer Cohen,1062,3.6,Closed
+T-0475,1/19/2026,1/29/2026,Charlie,Vehicle,3,Noa Mizrahi,204,10.0,Closed
+T-0476,4/17/2026,,Alpha,Drone,3,Omer Cohen,"$1,045",3.2,Open
+T-0477,6/15/2026,6/18/2026,Charlie,Radio,1,Maya Biton,$148,3.4,Closed
+T-0478,4/26/2026,5/5/2026,Bravo,Vehicle,2,Omer Cohen,"$1,762",7.1,Closed
+T-0479,2/2/2026,2/9/2026,Alpha,Radio,3,Maya Biton,140 USD,1.9,Closed
+T-0480,3/8/2026,3/10/2026,Delta,Generator,2,Lior Azulay,$748,6.6,CLOSED
+T-0481,2/6/2026,2/8/2026,Delta,RADIO,1,Noa Mizrahi,145,2.8,Closed
+T-0482,1/24/2026,1/27/2026,Alpha,Vehicle ,1,Noa Mizrahi,1861,9.6,Closed
+T-0483,5/6/2026,5/4/2026,Echo,Drone ,2,Maya Biton,1526,7.3,Closed
+T-0484,2/25/2026,3/1/2026,Charlie,Radio,3,Lior Azulay,142 USD,3.5,Closed
+T-0485,1/1/2026,1/4/2026,Bravo,Radio,2,Noa Mizrahi,243,4.1,Closed
+T-0486,5/31/2026,6/1/2026,charlie, generator,1,Lior Azulay,592,8.8,Closed
+T-0487,5/22/2026,6/4/2026,Bravo,Drone,3,Yoav Peretz,1202,3.0,Closed
+T-0488,1/30/2026,2/10/2026,Bravo,Generator,3,Dana Levi,$707,6.3,Closed
+T-0489,1/21/2026,1/25/2026,Bravo,Night Vision,2,Noa Mizrahi,846,4.4,Closed
+T-0490,1/10/2026,1/12/2026,Echo ,Night Vision,1,Noa Mizrahi,578,4.4,Closed
+T-0491,5/4/2026,5/14/2026,Delta,Radio,3,Lior Azulay,111 USD,4.9,closed
+T-0492,6/11/2026,6/16/2026,Echo,Generator,2,Noa Mizrahi,762,5.2,Closed
+T-0493,2/26/2026,2/28/2026,Bravo,Night Vision,2,Dana Levi,1779,3.8,Closed
+T-0494,1/25/2026,1/31/2026,Echo,Drone,3,Dana Levi,1224,5.4,Closed
+T-0495,3/5/2026,3/8/2026,Charlie,Radio,2,Omer Cohen,166 USD,2.6,Closed
+T-0496,3/9/2026,3/22/2026,echo,Vehicle,3,Yoav Peretz,1379 USD,1.5,Closed
+T-0497,1/17/2026,1/20/2026,Echo,Radio,1,Lior Azulay,79,0.9,Closed
+T-0498,6/28/2026,7/4/2026, bravo,Vehicle,2,Noa Mizrahi,1655 USD,11.6,Closed
+T-0499,6/19/2026,6/22/2026,Delta, radio,2,Noa Mizrahi,-120,2.1,Closed
+T-0500,6/1/2026,6/12/2026,Delta,Radio,2,Omer Cohen,143 USD,3.3,CLOSED
+T-0501,6/7/2026,,Delta,Radio,3,Maya Biton,118 USD,3.3,Closed
+T-0502,5/31/2026,6/2/2026,Charlie,Radio,2,Dana Levi,119,4.3, closed
+T-0503,4/10/2026,4/17/2026,Bravo,Radio,2,Yoav Peretz,155,0.5,Closed
+T-0504,3/10/2026,3/18/2026,Delta,Vehicle,3,Maya Biton,1870,8.6,Closed
+T-0505,3/5/2026,3/11/2026,Delta,Night Vision,2,Yoav Peretz,776,3.6,Closed
+T-0506,1/30/2026,2/9/2026,Echo,Generator,3,Omer Cohen,971,8.5,Closed
+T-0507,6/23/2026,6/28/2026,Alpha,Radio,3,Lior Azulay,$278,2.8,Closed
+T-0508,2/14/2026,2/18/2026,Alpha,Vehicle,3,Dana Levi,1166,12.0, closed
+T-0509,4/22/2026,4/29/2026,Delta,Vehicle,2,Yoav Peretz,1647,7.0,Closed
+T-0510,2/9/2026,,Delta,Generator,2,Maya Biton,$967,6.2,Open
+T-0511,3/8/2026,,Bravo,Drone,2,Lior Azulay,$908,3.1,OPEN
+T-0512,5/25/2026,5/31/2026,Alpha,Vehicle,2,Dana Levi,1611,8.3,Closed
+T-0513,6/26/2026,6/30/2026,Alpha,Radio,3,Yoav Peretz,164,3.2,CLOSED
+T-0514,4/10/2026,4/19/2026,Charlie,DRONE,3,Yoav Peretz,787 USD,7.4,Closed
+T-0515,3/25/2026,3/30/2026,Delta,Drone,2,Omer Cohen,973,3.8,Closed
+T-0516,1/27/2026,2/6/2026,Echo, vehicle,2,Dana Levi,1320,9.3,Closed
+T-0517,6/3/2026,5/30/2026,Echo,Vehicle,3,Lior Azulay,1972,8.6,Closed
+T-0518,3/18/2026,3/26/2026,Bravo,Vehicle,1,Omer Cohen,1798,3.9,Closed
+T-0519,3/11/2026,3/16/2026,Delta,Night Vision,2,Dana Levi,2160,TBD,Closed
+T-0520,4/7/2026,4/10/2026,Echo,Vehicle,2,Lior Azulay,1342,7.1,Closed
+T-0521,6/25/2026,7/2/2026,Echo,Night Vision,3,Maya Biton,235 USD,1.5, closed
+T-0521,6/25/2026,7/2/2026,Echo,Night Vision,3,Maya Biton,235 USD,1.5, closed
+T-0522,6/4/2026,6/15/2026, charlie,Generator,3,Maya Biton,608,7.1,Closed
+T-0523,3/9/2026,3/16/2026,Echo,Night Vision ,3,Noa Mizrahi,584,3.3,Closed
+T-0524,4/9/2026,4/18/2026,Alpha,DRONE,2,Maya Biton,$644,4.9,Closed
+T-0525,6/8/2026,6/11/2026,Delta,Vehicle,1,Noa Mizrahi,1203,8.2,Closed 
+T-0526,1/18/2026,1/25/2026,Echo,Radio,3,Lior Azulay,534,1.9,Closed
+T-0527,2/17/2026,2/20/2026,Bravo,generator,1,Yoav Peretz,574,6.7,Closed
+T-0528,4/25/2026,5/1/2026,Echo,Vehicle,2,Yoav Peretz,"$1,615",8.3,Closed
+T-0529,2/11/2026,2/13/2026,Bravo,Radio ,2,Maya Biton,0,1.6,Closed
+T-0530,6/9/2026,6/11/2026,Charlie,Radio,1,Omer Cohen,$121,0.7,Closed
+T-0531,4/20/2026,4/28/2026,Alpha,VEHICLE,2,Yoav Peretz,1406,10.1,CLOSED
+T-0532,6/13/2026,6/19/2026,Echo ,Vehicle,3,Noa Mizrahi,1350,14.1,Closed
+T-0533,3/28/2026,4/3/2026,Delta,Night Vision,2,Omer Cohen,805,2.8,Closed
+T-0534,6/5/2026,6/11/2026,Alpha,Vehicle,3,Omer Cohen,611,7.7,Closed
+T-0535,2/10/2026,2/15/2026,Alpha,Generator,3,Lior Azulay,1021,1.3,Closed
+T-0536,4/16/2026,4/20/2026,Alpha,Generator,2,Maya Biton,$898,3.6,Closed
+T-0537,3/23/2026,3/30/2026,Delta,Generator,3,Yoav Peretz,818,6.3,Closed
+T-0538,4/1/2026,4/4/2026,Alpha,Night Vision,1,Omer Cohen,446,4.8,Closed
+T-0539,4/19/2026,4/23/2026,Alpha,Drone ,1,Yoav Peretz,551,4.1,Closed
+T-0540,5/20/2026,5/28/2026,Alpha,Radio,1,Omer Cohen,142,2.4,Closed 
+T-0541,1/5/2026,1/10/2026,Echo,Generator,2,Lior Azulay,962,5.4,Closed 
+T-0542,3/6/2026,3/9/2026,Alpha,Vehicle,1,Dana Levi,"$1,343",9.2,Closed 
+T-0543,6/30/2026,,Alpha ,Radio,3,Lior Azulay,$116,2.8, open
+T-0544,5/21/2026,5/27/2026,ALPHA,Vehicle,3,Dana Levi,1970 USD,9.6, closed
+T-0545,6/3/2026,6/6/2026,Alpha,Radio,2,Maya Biton,62,3.6,Closed
+T-0546,5/5/2026,5/8/2026,Delta,Generator,1,Lior Azulay,718,3.3,CLOSED
+T-0547,5/24/2026,,Alpha, generator,2,Noa Mizrahi,827,7.5,Open
+T-0548,5/14/2026,5/20/2026,BRAVO,Radio,3,Dana Levi,161,1.8,Closed
+T-0549,6/22/2026,6/28/2026,Echo,Vehicle,1,Yoav Peretz,1868,11.1,Closed
+T-0550,1/5/2026,1/17/2026,Bravo,Vehicle,3,Maya Biton,2471,2.6,Closed
+T-0551,2/22/2026,3/6/2026,Delta,RADIO,3,Omer Cohen,111,3.9,Closed
+T-0552,6/23/2026,7/9/2026,Delta,Generator,3,Yoav Peretz,1297 USD,5.9,Closed
+T-0553,1/10/2026,1/7/2026,Delta ,Night Vision,3,Yoav Peretz,$346,4.1,Closed
+T-0554,6/16/2026,6/17/2026,Echo,Radio,1,Lior Azulay,143,3.0,Closed
+T-0555,5/6/2026,,Echo,Night Vision,3,Omer Cohen,662,5.0,Open
+T-0556,2/20/2026,2/25/2026,Alpha,Generator,2,Maya Biton,371,8.5,Closed
+T-0557,3/31/2026,4/2/2026,Alpha,Vehicle,2,Noa Mizrahi,995,11.6,Closed
+T-0558,4/2/2026,4/12/2026,Alpha,Vehicle,3,Noa Mizrahi,1001,10.3,Closed
+T-0559,3/10/2026,3/12/2026,Charlie,Vehicle,2,Maya Biton,1425,9.8,Closed
+T-0560,3/30/2026,4/4/2026,Bravo,Night Vision,2,Omer Cohen,704,5.4,Closed
+T-0561,1/21/2026,1/22/2026,Echo,Generator,1,Dana Levi,1149,7.0,closed
+T-0562,5/3/2026,5/5/2026,Echo,NIGHT VISION,1,Maya Biton,106,2.5,Closed
+T-0563,3/27/2026,4/2/2026,Bravo,Radio,3,Dana Levi,173,3.8,Closed
+T-0564,5/18/2026,5/23/2026,Alpha,RADIO,1,Yoav Peretz,168,3.1,Closed
+T-0565,3/26/2026,3/27/2026,delta,Generator,1,Maya Biton,759 USD,7.1,Closed
+T-0566,6/28/2026,7/3/2026,Charlie,Drone,2,Dana Levi,1253,2.2,Closed 
+T-0567,2/22/2026,3/4/2026,Delta,Night Vision,2,Yoav Peretz,1031 USD,2.5,Closed
+T-0568,2/28/2026,3/2/2026,Bravo ,VEHICLE,1,Dana Levi,2060,3.3,CLOSED
+T-0569,2/18/2026,2/21/2026,CHARLIE, drone,3,Lior Azulay,1765,5.6,Closed
+T-0570,6/10/2026,6/13/2026,Bravo, drone,3,Maya Biton,1432 USD,5.6,Closed
+T-0571,1/28/2026,2/9/2026,Charlie,Radio,3,Omer Cohen,200,2.6,Closed
+T-0572,6/4/2026,6/19/2026,Alpha,Radio,3,Yoav Peretz,106,3.9,Closed
+T-0573,6/15/2026,6/16/2026,Echo,Night Vision,1,Noa Mizrahi,671,6.6,Closed
+T-0574,6/15/2026,6/20/2026,Delta, radio,2,Dana Levi,444,3.5,Closed
+T-0575,6/28/2026,6/29/2026,Alpha,Radio,1,Maya Biton,166,1.6,Closed
+T-0576,4/20/2026,4/22/2026,BRAVO,Radio,2,Dana Levi,149,3.3, closed
+T-0577,2/4/2026,,Charlie, vehicle,3,Lior Azulay,1667,6.4,Open 
+T-0578,4/19/2026,4/26/2026,Alpha,Drone,3,Noa Mizrahi,625,3.5,Closed
+T-0579,4/30/2026,5/10/2026,Charlie,Vehicle ,3,Maya Biton,637,10.5,Closed
+T-0580,6/8/2026,6/18/2026,ECHO, radio,3,Lior Azulay,105,2.8, closed
+T-0581,3/31/2026,4/2/2026,Delta ,Generator,2,Dana Levi,885,6.9,Closed 
+T-0581,3/31/2026,4/2/2026,Delta ,Generator,2,Dana Levi,885,6.9,Closed 
+T-0582,1/21/2026,1/24/2026,Alpha ,Drone,2,Maya Biton,1438,3.3,Closed
+T-0583,2/13/2026,2/24/2026,Charlie,Drone,2,Noa Mizrahi,1373,6.1,Closed 
+T-0584,6/13/2026,6/21/2026,Charlie,Generator,3,Omer Cohen,589,6.5,Closed
+T-0585,1/8/2026,,Alpha ,Vehicle ,2,Dana Levi,1019,5.2,open
+T-0586,3/12/2026,3/14/2026,Delta, drone,1,Lior Azulay,1752,,Closed
+T-0587,1/14/2026,1/24/2026,Delta,Radio,3,Omer Cohen,125,3.2,Closed
+T-0588,5/1/2026,5/13/2026,Delta,Radio,3,Yoav Peretz,159,1.6,Closed
+T-0589,4/15/2026,4/17/2026,DELTA,Generator ,1,Lior Azulay,501,1.7,closed
+T-0590,1/11/2026,1/23/2026,Bravo,Radio,3,Maya Biton,$135,1.8,Closed
+T-0591,5/10/2026,5/20/2026,delta,night vision,3,Noa Mizrahi,1029,6.4,Closed
+T-0592,5/25/2026,,Echo ,Radio,3,Noa Mizrahi,$210,0.5,Open 
+T-0593,5/16/2026,,CHARLIE,Drone,2,Noa Mizrahi,"$1,087",4.0,Open
+T-0594,6/27/2026,7/8/2026,Bravo,Radio,3,Noa Mizrahi,620,2.1,CLOSED
+T-0595,1/25/2026,1/27/2026,Charlie,Radio,1,Dana Levi,218 USD,2.0,Closed
+T-0596,6/1/2026,6/7/2026,Bravo,Radio,2,Omer Cohen,146,2.4,Closed
+T-0597,2/23/2026,3/3/2026,Bravo,Drone,2,Yoav Peretz,1628,3.8,Closed
+T-0598,2/11/2026,2/13/2026,Echo,night vision,1,Dana Levi,500,3.5,Closed
+T-0599,6/26/2026,, charlie,Vehicle,1,Omer Cohen,840,8.6,Open
+T-0600,5/11/2026,5/13/2026,delta,Radio,2,Noa Mizrahi,$98,2.0,Closed
+T-0601,4/12/2026,4/24/2026,Echo,Drone,3,Dana Levi,654 USD,4.9,Closed
+T-0602,2/21/2026,3/2/2026,Charlie,Vehicle,3,Yoav Peretz,1484,8.3,Closed 
+T-0603,5/17/2026,6/1/2026,CHARLIE,radio,3,Yoav Peretz,50,3.2,Closed
+T-0604,5/24/2026,5/27/2026,Echo,Drone,1,Maya Biton,1098,3.1,Closed
+T-0605,3/8/2026,3/11/2026,Alpha, night vision,2,Omer Cohen,597,3.1,Closed
+T-0606,5/26/2026,6/3/2026,bravo,Vehicle,2,Yoav Peretz,"$1,265",9.6,Closed
+T-0607,2/26/2026,3/5/2026,Echo,Drone,3,Maya Biton,1177,6.3,Closed
+T-0608,3/1/2026,3/7/2026,Delta,Vehicle,3,Dana Levi,1746,5.0,Closed
+T-0609,5/11/2026,5/13/2026,Delta,Vehicle,2,Lior Azulay,1501,5.8,Closed 
+T-0610,5/15/2026,5/17/2026,Echo,Generator,2,Omer Cohen,1248 USD,8.1,Closed
+T-0611,6/17/2026,6/25/2026,Delta ,RADIO,2,Yoav Peretz,218 USD,3.0,Closed
+T-0612,6/16/2026,6/27/2026,Charlie, radio,3,Omer Cohen,$256,3.1,Closed
+T-0613,4/26/2026,4/30/2026,delta,Radio,2,Yoav Peretz,146,2.5,CLOSED
+T-0614,6/9/2026,6/20/2026,Bravo,Vehicle,3,Maya Biton,1260 USD,6.0,CLOSED
+T-0615,3/26/2026,3/28/2026,Bravo,Night Vision,2,Dana Levi,543,4.5,Closed
+T-0616,1/1/2026,1/6/2026,ALPHA,Vehicle,2,Dana Levi,805,10.4,Closed
+T-0617,2/1/2026,,Delta,Vehicle,2,Noa Mizrahi,92 USD,3.8,Open
+T-0618,2/23/2026,2/27/2026,Bravo, drone,2,Maya Biton,592,4.5,Closed
+T-0619,5/17/2026,5/22/2026,Bravo,Night Vision,2,Omer Cohen,1093,3.9,Closed
+T-0620,4/21/2026,,delta,vehicle,3,Yoav Peretz,1354,12.0,OPEN
+T-0621,4/18/2026,4/21/2026,Alpha,Drone,2,Dana Levi,$781,6.1,Closed
+T-0622,1/2/2026,1/9/2026,Echo,generator,3,Lior Azulay,"$1,033",2.6,Closed
+T-0623,1/6/2026,1/8/2026,Charlie,Vehicle,1,Noa Mizrahi,442,9.8,Closed
+T-0624,3/20/2026,3/22/2026,Alpha,Vehicle,1,Noa Mizrahi,1492 USD,10.1,Closed
+T-0625,3/28/2026,,Echo,drone,3,Omer Cohen,1200,3.7,Open
+T-0626,1/2/2026,1/13/2026,Bravo,Generator,2,Omer Cohen,958,7.1,closed
+T-0627,2/24/2026,3/10/2026,Bravo , radio,3,Yoav Peretz,$582,3.4,Closed
+T-0628,6/23/2026,6/27/2026,Charlie, radio,3,Lior Azulay,143 USD,3.1,Closed 
+T-0629,1/30/2026,2/8/2026,CHARLIE,Vehicle,3,Lior Azulay,1003,12.1,Closed
+T-0630,1/26/2026,2/7/2026,Alpha,Radio,3,Yoav Peretz,355,3.4,Closed
+T-0630,1/26/2026,2/7/2026,Alpha,Radio,3,Yoav Peretz,355,3.4,Closed
+T-0631,3/6/2026,3/10/2026,Alpha,Radio,2,Dana Levi,150,3.6,Closed
+T-0632,6/15/2026,6/25/2026,Bravo, radio,3,Dana Levi,228,4.6,Closed
+T-0633,2/13/2026,2/19/2026,Echo,Generator,3,Noa Mizrahi,644,2.1,Closed
+T-0634,5/26/2026,6/4/2026,Echo, night vision,3,Omer Cohen,"$1,913",4.2,Closed
+T-0635,4/25/2026,4/28/2026,Delta, vehicle,2,Omer Cohen,685,5.8,Closed
+T-0636,5/30/2026,6/8/2026,Echo ,Vehicle,3,Dana Levi,1115,3.9,CLOSED
+T-0637,6/24/2026,6/25/2026,Alpha,Radio,1,Lior Azulay,132,2.4,Closed
+T-0638,3/4/2026,3/10/2026,Echo,Generator ,2,Omer Cohen,575,7.5,Closed
+T-0639,6/10/2026,6/17/2026,Bravo,Vehicle,3,Omer Cohen,1892,5.7,Closed
+T-0640,3/4/2026,3/8/2026,Delta,Night Vision,2,Maya Biton,1642,3.8,Closed
+T-0641,4/25/2026,5/5/2026,Charlie,Vehicle ,3,Yoav Peretz,"$1,268",13.3,Closed
+T-0642,2/27/2026,3/14/2026,Charlie, drone,3,Yoav Peretz,1507,7.3,Closed
+T-0643,4/3/2026,4/6/2026,Bravo,RADIO,1,Omer Cohen,pending,2.0, closed
+T-0644,1/15/2026,1/22/2026,Alpha,Radio,3,Lior Azulay,156,2.9,Closed 
+T-0645,4/25/2026,5/1/2026,Delta,Drone,3,Dana Levi,551,6.1,Closed
+T-0646,1/4/2026,1/10/2026,Delta,Vehicle,3,Omer Cohen,817 USD,16.4,Closed
+T-0647,5/6/2026,5/17/2026,Echo,Night Vision,3,Lior Azulay,960,3.1,Closed
+T-0648,6/17/2026,6/21/2026,Charlie,Drone ,3,Maya Biton,775 USD,3.9,Closed
+T-0649,5/11/2026,5/17/2026,Charlie,Radio,2,Omer Cohen,223,2.8,Closed
+T-0650,4/19/2026,4/25/2026,Delta,Vehicle,2,Omer Cohen,1889,2.0,Closed
+T-0651,5/25/2026,6/5/2026,Delta,Generator,3,Maya Biton,680,4.3, closed
+T-0651,5/25/2026,6/5/2026,Delta,Generator,3,Maya Biton,680,4.3, closed
+T-0652,4/26/2026,5/6/2026,Alpha,Radio,3,Dana Levi,220,2.1,Closed
+T-0653,5/5/2026,5/9/2026,Alpha,Generator,3,Yoav Peretz,932,2.1,Closed
+T-0654,2/17/2026,2/20/2026,Echo,radio,3,Maya Biton,165,3.7,Closed
+T-0655,4/13/2026,,Delta,Radio,1,Lior Azulay,201,TBD,Open
+T-0656,6/4/2026,6/10/2026,Bravo,VEHICLE,2,Yoav Peretz,1602,12.7,Closed
+T-0657,2/3/2026,2/6/2026,Delta, vehicle,1,Maya Biton,1491,11.7,CLOSED
+T-0658,6/11/2026,6/13/2026,Bravo,Vehicle,2,Omer Cohen,812,12.0,Closed
+T-0659,4/21/2026,4/28/2026,Alpha,Generator ,3,Dana Levi,1079,5.4,Closed
+T-0660,2/18/2026,2/20/2026,Alpha,Night Vision,1,Noa Mizrahi,829 USD,5.0,CLOSED
+T-0661,1/17/2026,1/19/2026,Delta,VEHICLE,1,Noa Mizrahi,1955,7.7, closed
+T-0662,2/6/2026,2/10/2026,CHARLIE,Radio,2,Omer Cohen,76,4.0,Closed
+T-0663,1/31/2026,2/10/2026,Delta,Radio,3,Lior Azulay,$209,1.7,Closed
+T-0664,2/19/2026,2/22/2026,Echo,Night Vision,2,Noa Mizrahi,,4.8,CLOSED
+T-0665,1/9/2026,1/12/2026,Delta,Radio,3,Maya Biton,150,3.4,Closed
+T-0666,4/4/2026,4/10/2026, delta,Generator,3,Lior Azulay,"$1,396",5.8,Closed
+T-0667,6/7/2026,6/12/2026,Delta,Generator,2,Lior Azulay,1290,6.2,Closed
+T-0668,6/17/2026,,Alpha,Generator,3,Yoav Peretz,792,6.6,Open
+T-0669,2/25/2026,3/3/2026,Charlie,RADIO,3,Dana Levi,126,3.8, closed
+T-0670,6/5/2026,6/11/2026,Echo,Night Vision,2,Yoav Peretz,699,2.6,Closed
+T-0671,6/14/2026,6/27/2026,Delta,Vehicle,3,Yoav Peretz,1723,11.4,closed
+T-0672,3/24/2026,3/30/2026,Bravo,RADIO,2,Maya Biton,145,1.7,Closed
+T-0673,1/30/2026,,Alpha,Generator,3,Omer Cohen,1061,7.2,Open
+T-0674,2/24/2026,3/3/2026,Delta,Radio,3,Lior Azulay,114,2.0,Closed
+T-0675,4/27/2026,5/3/2026,Alpha,Generator,2,Dana Levi,$429,8.0,Closed
+T-0676,6/2/2026,6/5/2026,BRAVO,Generator,1,Omer Cohen,655,6.3,closed
+T-0677,6/24/2026,7/2/2026,Bravo,Radio,3,Noa Mizrahi,189 USD,3.5,Closed
+T-0678,2/19/2026,3/3/2026,Bravo,RADIO,3,Maya Biton,196,2.1,Closed
+T-0679,5/20/2026,5/29/2026,Delta,Generator,3,Dana Levi,333,7.9,Closed
+T-0680,5/11/2026,5/14/2026,Charlie,Drone,1,Maya Biton,806,0.7,Closed
+T-0681,4/23/2026,5/1/2026,Charlie,Vehicle,3,Lior Azulay,2148,6.7, closed
+T-0682,2/17/2026,,DELTA,Night Vision,1,Maya Biton,842,2.8,Open
+T-0683,4/25/2026,5/1/2026,Alpha,Radio,3,Omer Cohen,345 USD,2.1, closed
+T-0684,4/26/2026,4/30/2026,Echo ,Radio,3,Omer Cohen,75,3.3,Closed
+T-0685,2/21/2026,2/28/2026,ECHO,Night Vision,3,Lior Azulay,553,3.2,Closed
+T-0686,5/19/2026,5/24/2026,Charlie,Vehicle,2,Noa Mizrahi,1693,13.5,closed
+T-0687,4/8/2026,4/17/2026,Charlie,Generator,3,Yoav Peretz,664,7.3,Closed
+T-0688,4/1/2026,4/10/2026, delta,Vehicle,3,Omer Cohen,,3.6,Closed
+T-0689,4/31/2026,5/27/2026,Delta,Radio,1,Lior Azulay,286,3.8,Closed
+T-0690,6/30/2026,7/8/2026,Charlie,Radio,3,Noa Mizrahi,105,3.0,Closed
+T-0691,1/25/2026,2/2/2026,Alpha,RADIO,3,Dana Levi,150,2.2,Closed 
+T-0692,1/20/2026,1/26/2026,CHARLIE,Radio,3,Dana Levi,$137,2.0,Closed
+T-0693,3/31/2026,4/6/2026,Echo,Generator,2,Lior Azulay,286,5.3,Closed
+T-0694,4/26/2026,4/29/2026,Echo,Night Vision,3,Omer Cohen,$361,1.4,Closed
+T-0695,6/28/2026,6/30/2026,Alpha,Night Vision,2,Lior Azulay,682,4.4,Closed
+T-0696,1/8/2026,1/15/2026,Echo,Vehicle,1,Omer Cohen,1474,7.4,Closed
+T-0697,2/28/2026,3/6/2026,Delta,Generator,2,Dana Levi,1015,9.4,Closed
+T-0698,5/17/2026,5/20/2026,Charlie,Radio,1,Omer Cohen,$72,3.0,Closed
+T-0699,1/22/2026,1/28/2026,Echo, generator,3,Omer Cohen,294,2.5,Closed 
+T-0700,3/28/2026,4/1/2026,Delta,Radio,2,Lior Azulay,93,2.5,Closed
+T-0701,5/3/2026,5/11/2026,ECHO,Vehicle,3,Yoav Peretz,1428,12.6,Closed
+T-0702,1/8/2026,1/18/2026,bravo, night vision,3,Omer Cohen,824 USD,4.9,CLOSED
+T-0703,6/7/2026,6/13/2026,Alpha,Drone,1,Yoav Peretz,1346,6.5,Closed
+T-0704,2/20/2026,3/3/2026,Charlie, generator,3,Maya Biton,1190,2.6,Closed
+T-0705,3/28/2026,3/31/2026,ECHO,Radio,1,Omer Cohen,211,2.5,Closed
+T-0706,4/15/2026,4/19/2026,bravo,Radio,3,Lior Azulay,172,0.8,Closed
+T-0707,6/2/2026,6/13/2026,Echo,Night Vision,3,Noa Mizrahi,761,1.8,Closed
+T-0708,3/5/2026,,ECHO,Generator,2,Omer Cohen,749,9.1,Open
+T-0709,1/18/2026,1/24/2026,Delta,Vehicle ,3,Lior Azulay,"$1,070",7.2, closed
+T-0710,1/19/2026,1/26/2026,Delta, night vision,3,Omer Cohen,653,1.6,Closed 
+T-0711,4/24/2026,,Bravo ,RADIO,2,Omer Cohen,219,3.2,Open
+T-0712,3/22/2026,3/30/2026,charlie,Vehicle,3,Lior Azulay,1581,3.5,Closed
+T-0713,4/24/2026,5/3/2026,Charlie,Radio,3,Dana Levi,$93,2.6,Closed
+T-0714,6/29/2026,7/2/2026,Bravo,generator,1,Dana Levi,888 USD,7.1,CLOSED
+T-0715,5/4/2026,5/7/2026,Delta,Vehicle,3,Omer Cohen,2179,10.0,Closed
+T-0716,5/4/2026,5/9/2026,Delta,Radio,3,Noa Mizrahi,114,3.6,closed
+T-0717,1/26/2026,1/28/2026,Alpha,Radio,1,Lior Azulay,$200,2.6,Closed
+T-0718,2/10/2026,2/15/2026,Alpha,Drone,2,Dana Levi,4112,3.0,Closed
+T-0719,6/5/2026,6/15/2026,Delta,Night Vision,3,Omer Cohen,694 USD,5.4,Closed
+T-0720,6/21/2026,6/24/2026,Alpha,Vehicle,2,Lior Azulay,776,2.9,Closed
+T-0721,5/25/2026,,Echo,Radio,3,Yoav Peretz,153,1.2,Open
+T-0722,5/2/2026,5/7/2026,Bravo,Radio,2,Lior Azulay,66,2.6,Closed
+T-0723,5/30/2026,,Bravo,Drone,3,Yoav Peretz,1146,7.1,Open
+T-0724,5/29/2026,5/30/2026,Bravo,Generator,1,Lior Azulay,686,5.9,Closed
+T-0725,5/11/2026,5/22/2026,Delta,Vehicle,3,Yoav Peretz,0,9.4,Closed
+T-0726,3/5/2026,3/10/2026, bravo,Radio,1,Yoav Peretz,115 USD,1.8,CLOSED
+T-0727,4/16/2026,4/24/2026,Delta,Radio,2,Omer Cohen,$146,3.2,Closed
+T-0728,6/5/2026,6/13/2026,Delta,Vehicle ,3,Noa Mizrahi,1083,9.9,Closed
+T-0729,4/10/2026,4/18/2026, alpha,Night Vision,3,Maya Biton,426,2.5,Closed 
+T-0730,4/5/2026,4/10/2026, echo,Radio,3,Lior Azulay,82,2.1,Closed
+T-0731,5/19/2026,5/26/2026,Alpha,Night Vision ,3,Lior Azulay,641,3.7,Closed
+T-0732,2/4/2026,2/10/2026,Bravo,Vehicle,2,Dana Levi,"$2,057",6.7,Closed
+T-0733,4/24/2026,5/1/2026,Delta,Drone,3,Lior Azulay,858 USD,5.9,Closed
+T-0734,3/1/2026,3/6/2026,Echo,Vehicle,2,Dana Levi,1748,11.0,Closed
+T-0735,1/22/2026,1/26/2026,Alpha,Night Vision,2,Maya Biton,792,3.3,Closed
+T-0736,3/22/2026,4/2/2026,Charlie,Generator,3,Yoav Peretz,526,7.5,Closed
+T-0737,5/8/2026,,Alpha,Drone,3,Maya Biton,1862,3.2,Open
+T-0738,5/31/2026,6/6/2026,Echo,Generator ,1,Yoav Peretz,1470,2.3,Closed
+T-0739,4/27/2026,5/3/2026,Bravo,Drone,2,Yoav Peretz,$708,5.4,CLOSED
+T-0740,2/24/2026,2/27/2026,Alpha,Drone,3,Omer Cohen,1143,6.5,Closed
+T-0741,2/19/2026,2/21/2026,ALPHA,Drone,1,Maya Biton,667,3.6,Closed
+T-0742,4/24/2026,4/27/2026,Bravo,Generator,1,Maya Biton,"$1,214",5.2,Closed
+T-0743,3/5/2026,3/16/2026,Echo,Radio,3,Dana Levi,165,3.4,Closed
+T-0744,2/21/2026,2/28/2026,Bravo,Night Vision,2,Yoav Peretz,781,5.0,Closed
+T-0745,2/28/2026,3/3/2026,bravo,Vehicle,1,Omer Cohen,1905,6.8,Closed
+T-0746,5/14/2026,5/21/2026,Echo,Vehicle,2,Yoav Peretz,1429,13.2,CLOSED
+T-0747,2/21/2026,2/25/2026,Delta,Vehicle,2,Maya Biton,1428,8.1,Closed
+T-0748,6/15/2026,6/23/2026,Charlie,Vehicle,3,Yoav Peretz,1548,11.0,Closed
+T-0749,3/13/2026,3/18/2026,Delta,Generator,2,Omer Cohen,1005,8.4,Closed
+T-0750,2/3/2026,2/9/2026,Delta,Generator,2,Lior Azulay,825,6.3,Closed
+T-0751,6/3/2026,6/10/2026,Delta,Vehicle,2,Yoav Peretz,"$2,085",6.5,Closed
+T-0752,2/18/2026,2/24/2026,ECHO,Radio,2,Maya Biton,155,1.4,Closed
+T-0753,1/16/2026,1/22/2026, delta,Drone,3,Omer Cohen,1432,10.6,Closed
+T-0754,5/26/2026,5/27/2026, delta,Radio,1,Omer Cohen,148,2.3,Closed
+T-0755,6/4/2026,6/5/2026,Bravo,Night Vision ,1,Maya Biton,1609 USD,2.3,Closed
+T-0756,1/28/2026,,Alpha,GENERATOR,3,Lior Azulay,593,4.1,OPEN
+T-0757,3/1/2026,3/9/2026,Bravo,Generator,1,Yoav Peretz,829,6.4,Closed
+T-0758,6/9/2026,6/11/2026,Bravo,Drone,2,Lior Azulay,1506,5.1, closed
+T-0759,3/28/2026,4/1/2026,Alpha,Vehicle,2,Dana Levi,1190,11.3,closed
+T-0760,1/30/2026,2/9/2026,Delta,Drone,3,Maya Biton,414,4.3,Closed
+T-0761,6/17/2026,6/25/2026, bravo,Vehicle,2,Yoav Peretz,-40,10.9,Closed
+T-0762,6/1/2026,6/6/2026,Alpha,Night Vision,2,Maya Biton,453,6.0,Closed
+T-0763,6/18/2026,6/20/2026,ECHO,Night Vision,2,Dana Levi,$681,4.8,Closed
+T-0764,5/19/2026,5/25/2026,Echo,Night Vision,2,Noa Mizrahi,1174,2.3,Closed
+T-0765,3/31/2026,4/5/2026,Alpha,Generator,2,Lior Azulay,$884,7.1,CLOSED
+T-0766,5/11/2026,5/15/2026,Echo,Vehicle,1,Yoav Peretz,1730,12.0,Closed
+T-0767,3/25/2026,3/27/2026,Alpha,Vehicle,2,Noa Mizrahi,1370,9.5,Closed
+T-0768,6/22/2026,6/29/2026,delta,Radio,2,Yoav Peretz,81,3.2,Closed
+T-0769,2/11/2026,2/21/2026,Alpha,Radio,3,Dana Levi,145,2.0,Closed
+T-0770,1/21/2026,,BRAVO,Vehicle,2,Dana Levi,1188,11.2,Open
+T-0771,6/5/2026,6/15/2026,Echo,Night Vision,3,Yoav Peretz,532 USD,0,Closed 
+T-0772,1/10/2026,1/12/2026,Delta,Vehicle,1,Dana Levi,"$1,857",5.4,Closed
+T-0773,5/12/2026,5/18/2026,Echo,Night Vision,3,Dana Levi,759,3.3,Closed
+T-0774,4/11/2026,4/19/2026,Echo,generator,3,Omer Cohen,469,5.0,Closed
+T-0775,5/6/2026,5/15/2026,Charlie, vehicle,3,Dana Levi,1410,12.0,Closed
+T-0776,5/26/2026,5/28/2026,Charlie,Drone,2,Omer Cohen,798,8.5,Closed
+T-0777,2/5/2026,2/9/2026,DELTA,Vehicle,2,Yoav Peretz,925,4.6,Closed
+T-0778,6/15/2026,6/22/2026,Bravo ,Radio,3,Omer Cohen,239,0.6,Closed
+T-0779,1/19/2026,1/24/2026,Delta,Night Vision,1,Yoav Peretz,652,4.8,Closed
+T-0780,5/14/2026,5/16/2026,Alpha,Generator,2,Noa Mizrahi,$979,6.1, closed
+T-0781,3/21/2026,3/26/2026,Bravo,Radio,2,Yoav Peretz,pending,2.3,Closed
+T-0782,6/4/2026,6/13/2026,Bravo,Radio,3,Lior Azulay,118,2.7,CLOSED
+T-0783,6/24/2026,,Bravo,generator,3,Lior Azulay,984,6.8,Open
+T-0784,1/6/2026,1/11/2026,Alpha,RADIO,3,Noa Mizrahi,137,0.5,CLOSED
+T-0785,2/15/2026,,Alpha ,Drone,3,Dana Levi,$917,2.8,Open
+T-0786,2/1/2026,2/4/2026,ECHO,Night Vision,2,Lior Azulay,835,4.8,Closed
+T-0787,2/18/2026,3/2/2026,Echo,Vehicle,3,Dana Levi,1607,12.8,Closed
+T-0788,4/16/2026,4/27/2026,alpha,night vision,3,Maya Biton,549,3.9,Closed
+T-0789,6/8/2026,6/20/2026,ECHO,Radio,3,Dana Levi,$143,3.3,Closed
+T-0790,3/16/2026,3/25/2026, delta,Generator,2,Maya Biton,872,5.1,Closed
+T-0791,6/24/2026,6/26/2026,Bravo,Vehicle,2,Noa Mizrahi,843,12.0,Closed
+T-0792,1/10/2026,1/15/2026,Delta,Radio,2,Lior Azulay,146,0.8,Closed
+T-0793,4/8/2026,4/11/2026,Charlie,Radio,1,Yoav Peretz,145,4.0,Closed
+T-0794,4/9/2026,4/12/2026,Bravo,Radio,2,Noa Mizrahi,131,1.8,CLOSED
+T-0795,1/19/2026,1/21/2026,Bravo,Drone,1,Yoav Peretz,1778,7.6,Closed
+T-0796,1/21/2026,2/2/2026,Alpha, generator,3,Yoav Peretz,819,6.7,Closed
+T-0797,6/14/2026,6/19/2026,Echo,Radio,2,Maya Biton,368,4.4,Closed
+T-0798,2/3/2026,2/4/2026,Echo ,Radio,1,Lior Azulay,93,2.8,Closed 
+T-0798,2/3/2026,2/4/2026,Echo ,Radio,1,Lior Azulay,93,2.8,Closed 
+T-0799,4/1/2026,4/2/2026,Bravo,Radio,1,Noa Mizrahi,$42,2.5,Closed
+T-0800,2/5/2026,2/9/2026,Bravo,Vehicle,2,Dana Levi,865,4.9,Closed
+T-0801,1/21/2026,1/26/2026,Alpha,Generator,3,Maya Biton,"$1,190",4.1,Closed
+T-0802,5/23/2026,5/29/2026,Delta,Vehicle,3,Yoav Peretz,1364,7.9,Closed
+T-0803,2/5/2026,2/9/2026,Bravo,Generator ,2,Maya Biton,1450 USD,4.5,Closed
+T-0804,2/18/2026,2/20/2026,Delta, drone,1,Omer Cohen,"$1,357",4.0,Closed
+T-0805,3/17/2026,4/1/2026,Bravo ,Vehicle,3,Yoav Peretz,1637,4.4, closed
+T-0806,2/11/2026,2/24/2026,Delta,Drone,3,Yoav Peretz,1291,5.8,Closed
+T-0807,6/26/2026,7/10/2026,Charlie,Vehicle,3,Yoav Peretz,1682,8.5,Closed
+T-0808,4/11/2026,4/18/2026,Alpha,Night Vision,3,Omer Cohen,724,2.7,closed
+T-0809,4/22/2026,4/25/2026,Bravo,Radio,2,Noa Mizrahi,237,1.9,Closed
+T-0810,1/21/2026,1/23/2026,Bravo,Radio,1,Omer Cohen,105,2.2,Closed
+T-0811,3/9/2026,3/15/2026,Delta,Radio,2,Yoav Peretz,$146,2.7,Closed
+T-0812,4/11/2026,4/15/2026,Delta ,Vehicle,2,Omer Cohen,1200,9.4,Closed
+T-0813,4/29/2026,4/30/2026,Echo,Generator,1,Lior Azulay,775,5.8,Closed
+T-0814,6/3/2026,6/11/2026,ECHO, drone,3,Noa Mizrahi,1028,5.7,Closed
+T-0815,6/10/2026,6/11/2026,Alpha,Radio,1,Dana Levi,175,0.8,Closed
+T-0816,4/22/2026,4/30/2026,Alpha,Night Vision,3,Yoav Peretz,1149,2.6,Closed
+T-0817,4/23/2026,4/25/2026,Echo,RADIO,2,Lior Azulay,141,3.5,Closed
+T-0818,2/2/2026,2/8/2026,Charlie,Drone,3,Maya Biton,729,4.9,Closed
+T-0819,5/8/2026,5/10/2026,Echo,Radio,2,Maya Biton,190,4.0,Closed
+T-0820,4/15/2026,4/17/2026,Alpha,Drone,2,Noa Mizrahi,-120,5.0,Closed
+T-0821,2/14/2026,2/16/2026,Charlie,Radio,2,Lior Azulay,$142,2.4,Closed
+T-0822,1/10/2026,1/11/2026,Echo,Generator,1,Noa Mizrahi,366,12.4,Closed
+T-0823,1/14/2026,1/22/2026,Charlie,Radio,3,Omer Cohen,162,2.8,Closed
+T-0824,3/1/2026,3/12/2026,Bravo , generator,3,Lior Azulay,1190,9.2,Closed 
+T-0825,6/25/2026,7/2/2026,Charlie,Generator ,3,Omer Cohen,845,6.8,Closed
+T-0826,6/23/2026,6/29/2026, delta,Vehicle,3,Lior Azulay,1067,75,Closed
+T-0827,3/15/2026,3/30/2026,Bravo ,Radio ,3,Omer Cohen,181,1.8,Closed
+T-0828,3/25/2026,3/30/2026,Charlie,Night Vision,3,Dana Levi,364,4.1,closed
+T-0829,6/11/2026,6/14/2026,Delta,Radio,1,Omer Cohen,144,0.5,Closed
+T-0830,4/28/2026,5/6/2026,Charlie ,Vehicle,3,Omer Cohen,1056 USD,6.0,Closed
+T-0830,4/28/2026,5/6/2026,Charlie ,Vehicle,3,Omer Cohen,1056 USD,6.0,Closed
+T-0831,3/25/2026,,Alpha,radio,3,Maya Biton,141,3.3,Open
+T-0832,4/12/2026,4/17/2026,Bravo,Radio,2,Dana Levi,203,2.5,closed
+T-0833,6/1/2026,6/11/2026,Alpha,Drone,3,Dana Levi,956 USD,6.8,Closed
+T-0834,1/13/2026,1/21/2026,Bravo,Vehicle,3,Omer Cohen,1846,11.1,Closed
+T-0835,4/5/2026,4/8/2026,Delta,Night Vision,1,Maya Biton,783,3.5,Closed
+T-0836,3/17/2026,3/26/2026,Charlie,Generator,3,Dana Levi,371 USD,6.8,closed
+T-0837,1/7/2026,1/8/2026,Alpha,Drone ,1,Noa Mizrahi,813,6.0,Closed
+T-0838,5/14/2026,5/21/2026,ALPHA, generator,3,Maya Biton,$758,10.6,Closed
+T-0839,3/30/2026,4/2/2026,Charlie,Generator,2,Yoav Peretz,1014,5.4,Closed
+T-0840,5/26/2026,5/28/2026,Echo,Drone,1,Dana Levi,pending,2.6,Closed
+T-0841,4/10/2026,,Echo,Night Vision,2,Yoav Peretz,-80,0.5,open
+T-0842,5/16/2026,5/22/2026,Delta,Generator ,3,Yoav Peretz,1241,10.3,Closed
+T-0843,2/9/2026,,Delta ,Radio,2,Omer Cohen,155,2.5,Open 
+T-0844,4/23/2026,4/26/2026,Bravo ,Radio,1,Maya Biton,$80,3.7,Closed 
+T-0845,6/26/2026,7/1/2026,Delta,Generator,3,Omer Cohen,pending,9.7, closed
+T-0846,3/5/2026,3/11/2026,Alpha,Drone ,3,Yoav Peretz,"$1,328",5.4,Closed 
+T-0847,6/29/2026,7/2/2026,Charlie,Radio ,2,Lior Azulay,$272,0.9,Closed
+T-0848,3/29/2026,4/2/2026, alpha,Radio,2,Maya Biton,186,2.7,Closed
+T-0849,4/19/2026,4/23/2026,Bravo,Radio,3,Lior Azulay,126,1.7,Closed
+T-0850,1/24/2026,2/3/2026,Echo,RADIO,2,Maya Biton,143 USD,2.1,Closed 
+T-0851,5/21/2026,5/26/2026,Bravo,Generator ,1,Yoav Peretz,1250,1.1,Closed
+T-0852,4/26/2026,4/28/2026,Delta,Radio,1,Lior Azulay,92,2.4,Closed
+T-0853,2/12/2026,2/22/2026,Bravo,Radio,3,Dana Levi,201,3.7,Closed
+T-0854,2/24/2026,2/28/2026,Bravo,Vehicle,3,Lior Azulay,673 USD,4.4,CLOSED
+T-0855,3/12/2026,3/14/2026,Delta ,Vehicle,2,Dana Levi,"$1,555",7.4,Closed
+T-0855,3/12/2026,3/14/2026,Delta ,Vehicle,2,Dana Levi,"$1,555",7.4,Closed
+T-0856,5/9/2026,5/10/2026, charlie,Generator,1,Maya Biton,293,7.8,Closed
+T-0857,6/14/2026,6/16/2026,Echo,Radio,1,Lior Azulay,260,1.9,Closed
+T-0858,1/27/2026,2/5/2026,Echo,Drone,3,Lior Azulay,964,5.4, closed
+T-0859,4/29/2026,5/8/2026,Echo,Night Vision,3,Yoav Peretz,610,4.3,Closed
+T-0860,5/26/2026,6/1/2026,Charlie,Drone,3,Maya Biton,1783,10.4,CLOSED
+T-0861,1/18/2026,1/25/2026,Delta,Radio,2,Yoav Peretz,198,1.7,Closed
+T-0862,4/10/2026,4/12/2026,Delta, generator,2,Noa Mizrahi,328,10.8,Closed
+T-0863,2/16/2026,2/21/2026,Charlie,Vehicle,3,Lior Azulay,2871,14.9,Closed 
+T-0864,6/18/2026,6/20/2026,Delta,Radio,2,Lior Azulay,54,2.1,Closed
+T-0865,5/20/2026,5/27/2026,Echo,Drone,3,Omer Cohen,1144,3.7,Closed
+T-0866,1/21/2026,1/26/2026,Delta,Radio,2,Omer Cohen,88,3.4,Closed
+T-0867,1/27/2026,2/2/2026,Charlie,vehicle,2,Omer Cohen,890,5.4,Closed
+T-0868,6/5/2026,6/9/2026,Alpha, night vision,1,Yoav Peretz,$807,4.4,Closed
+T-0869,1/31/2026,2/6/2026,Delta,Radio,2,Dana Levi,118,2.1,Closed
+T-0870,1/10/2026,1/18/2026,echo,Radio,3,Maya Biton,151,2.6, closed
+T-0871,3/26/2026,3/31/2026,Bravo,Night Vision,2,Noa Mizrahi,164,1.4,Closed
+T-0872,2/21/2026,2/25/2026,Echo,Drone,3,Dana Levi,1366,3.3,Closed
+T-0873,4/23/2026,4/29/2026,Alpha,Drone,2,Dana Levi,557,2.3,Closed
+T-0874,2/28/2026,3/6/2026, bravo,Drone,3,Noa Mizrahi,$529,9.2, closed
+T-0875,4/7/2026,4/10/2026,Delta,Night Vision,1,Noa Mizrahi,977,1.2,Closed
+T-0876,4/23/2026,4/30/2026,Charlie, generator,2,Dana Levi,$657,3.2,Closed 
+T-0877,2/19/2026,2/22/2026,Charlie,Radio,3,Lior Azulay,166,1.6,Closed 
+T-0878,1/22/2026,2/1/2026, alpha,Radio,3,Omer Cohen,262,2.4,Closed
+T-0879,6/17/2026,6/23/2026, charlie,Radio,3,Noa Mizrahi,182 USD,2.3, closed
+T-0880,6/13/2026,6/16/2026,Bravo,GENERATOR,1,Omer Cohen,856,7.8,Closed
+T-0881,1/31/2026,2/5/2026,Charlie ,Radio,2,Maya Biton,182,0.6,Closed
+T-0882,4/25/2026,4/28/2026,Delta,radio,3,Noa Mizrahi,$269,3.2,Closed
+T-0882,4/25/2026,4/28/2026,Delta,radio,3,Noa Mizrahi,$269,3.2,Closed
+T-0883,4/27/2026,4/30/2026,DELTA,Night Vision,2,Lior Azulay,$814,6.4,Closed
+T-0884,3/11/2026,3/15/2026,Charlie,Vehicle,1,Yoav Peretz,1264,2.0,Closed
+T-0885,3/21/2026,3/25/2026,Echo,Generator,2,Dana Levi,569,4.0,Closed
+T-0886,2/7/2026,2/10/2026,Bravo,Radio,2,Omer Cohen,$55,1.8,Closed
+T-0887,5/16/2026,5/25/2026,Bravo,Radio,2,Yoav Peretz,65,2.7,Closed
+T-0888,5/29/2026,5/30/2026,Bravo,Generator,1,Maya Biton,1444,7.9,Closed
+T-0889,3/16/2026,3/31/2026,Bravo,Drone,3,Lior Azulay,1292,8.1,CLOSED
+T-0890,6/30/2026,7/6/2026,Delta ,Drone ,3,Yoav Peretz,822,3.6,Closed
+T-0891,1/18/2026,1/29/2026, charlie,Radio,3,Yoav Peretz,$44,-2,CLOSED
+T-0892,3/14/2026,3/20/2026,Charlie ,Night Vision,2,Lior Azulay,1133 USD,6.0,Closed
+T-0893,3/4/2026,3/12/2026,Echo, generator,3,Omer Cohen,638,0.6,Closed
+T-0894,4/21/2026,4/25/2026,Alpha,Night Vision,3,Noa Mizrahi,845,6.6,Closed
+T-0895,1/9/2026,1/12/2026,Charlie,Vehicle,1,Noa Mizrahi,1193,5.7,Closed
+T-0896,2/8/2026,2/10/2026,Charlie,Night Vision,2,Omer Cohen,"$1,054",4.0,Closed
+T-0897,6/3/2026,6/6/2026, delta,Drone,2,Maya Biton,1646,4.3,Closed
+T-0898,1/18/2026,1/23/2026,Alpha,Generator,2,Noa Mizrahi,446 USD,5.9,Closed
+T-0898,1/18/2026,1/23/2026,Alpha,Generator,2,Noa Mizrahi,446 USD,5.9,Closed
+T-0899,5/29/2026,6/5/2026,Alpha,Radio,2,Yoav Peretz,112,3.6,Closed
+T-0900,5/19/2026,5/24/2026,Delta,Drone,3,Lior Azulay,1239,7.6,Closed
+T-0901,4/7/2026,,Delta,Night Vision,2,Yoav Peretz,2268,4.1,Open
+T-0902,1/28/2026,2/8/2026,Alpha,RADIO,3,Lior Azulay,132 USD,4.2,Closed
+T-0903,5/16/2026,5/25/2026, bravo,Drone,3,Noa Mizrahi,1555,5.3, closed
+T-0904,4/16/2026,4/22/2026,Delta,Radio,2,Omer Cohen,50,1.8,Closed
+T-0905,2/4/2026,2/9/2026,Delta,Radio,2,Omer Cohen,170,0.6,Closed
+T-0906,3/5/2026,3/7/2026,Alpha,Radio,2,Maya Biton,150,1.6,Closed
+T-0907,2/15/2026,2/17/2026,Bravo,Drone ,2,Lior Azulay,2464,6.3,Closed
+T-0908,3/9/2026,3/11/2026,Delta,Radio,2,Dana Levi,$185,3.7,Closed
+T-0909,4/31/2026,2/27/2026,Bravo,Night Vision,3,Maya Biton,900,4.1, closed
+T-0910,1/1/2026,,Alpha,Night Vision,1,Dana Levi,995,4.1,Open
+T-0911,1/27/2026,1/29/2026,Alpha,Radio,1,Lior Azulay,193,2.1,Closed
+T-0912,4/7/2026,,Delta,Vehicle,2,Lior Azulay,1871,9.0,Open
+T-0913,1/11/2026,1/21/2026,Echo,Radio,3,Omer Cohen,$242,2.6,Closed
+T-0914,2/1/2026,2/4/2026,ECHO,Radio,2,Dana Levi,$213,3.7,Closed
+T-0915,2/9/2026,2/11/2026,Echo,Vehicle,2,Dana Levi,"$1,559",9.3,Closed 
+T-0916,5/5/2026,5/7/2026,Alpha,Radio,2,Noa Mizrahi,102 USD,2.1,Closed
+T-0917,1/22/2026,1/23/2026,Alpha,Radio,1,Noa Mizrahi,136,2.3,Closed
+T-0918,5/27/2026,6/7/2026,Echo,Radio,3,Noa Mizrahi,41,2.5,Closed
+T-0919,2/28/2026,3/3/2026,Delta,Night Vision,2,Dana Levi,560,2.9,Closed
+T-0920,5/4/2026,5/7/2026,Bravo ,Night Vision,3,Maya Biton,893,3.3,Closed 
+T-0921,3/25/2026,4/5/2026,Alpha,Radio,3,Omer Cohen,$171,1.8,Closed
+T-0922,5/16/2026,5/18/2026,Echo,Drone,1,Maya Biton,$865,3.3,Closed
+T-0923,2/24/2026,2/27/2026,Alpha,Night Vision,2,Omer Cohen,$314,4.2,Closed
+T-0924,1/8/2026,1/20/2026,Bravo,Night Vision,3,Noa Mizrahi,411,4.5,Closed
+T-0925,1/12/2026,1/15/2026,Bravo,Generator,1,Yoav Peretz,1179,3.2,Closed
+T-0926,1/26/2026,2/7/2026,alpha,Radio,3,Lior Azulay,77,2.6,Closed
+T-0926,1/26/2026,2/7/2026,alpha,Radio,3,Lior Azulay,77,2.6,Closed
+T-0927,5/1/2026,5/13/2026,Delta,Vehicle,3,Dana Levi,4185,10.2,Closed
+T-0928,1/2/2026,,Bravo,Drone,2,Yoav Peretz,1690 USD,7.6, open
+T-0929,6/17/2026,6/20/2026,Charlie, vehicle,3,Lior Azulay,2005,9.6,Closed
+T-0930,6/22/2026,6/26/2026,Alpha,Radio,3,Dana Levi,$148,2.7,Closed
+T-0931,4/18/2026,4/25/2026,Echo,Radio,3,Maya Biton,127,1.6,Closed
+T-0932,1/5/2026,1/11/2026,Echo, radio,3,Lior Azulay,$185,1.0,Closed
+T-0933,3/6/2026,3/12/2026,Charlie,Vehicle ,2,Yoav Peretz,1190,14.9,Closed
+T-0934,2/18/2026,2/21/2026,Echo,Generator,2,Dana Levi,888,6.3,Closed
+T-0935,2/9/2026,2/12/2026,Echo,Vehicle,3,Maya Biton,1768,10.2,closed
+T-0936,1/5/2026,,Echo,Vehicle,1,Yoav Peretz,690,11.1,Closed
+T-0937,5/18/2026,5/22/2026,Alpha,Radio,2,Omer Cohen,120 USD,1.9,Closed
+T-0938,1/17/2026,,Echo,Night Vision,2,Lior Azulay,$748,6.6,Open
+T-0939,6/23/2026,6/29/2026,Echo,Vehicle,2,Yoav Peretz,pending,9.8,Closed
+T-0940,1/29/2026,2/4/2026,Alpha,Radio,2,Yoav Peretz,180,3.6,closed
+T-0941,2/10/2026,2/12/2026,Delta,Vehicle,1,Maya Biton,5414,11.6,Closed
+T-0942,3/5/2026,3/11/2026,Alpha,Radio,2,Maya Biton,97 USD,1.5,Closed
+T-0943,1/3/2026,1/17/2026,Delta,Drone,3,Dana Levi,704,5.9,Closed
+T-0944,5/12/2026,, alpha,Vehicle,2,Omer Cohen,1005,14.1,Open
+T-0945,4/29/2026,5/9/2026, bravo,Vehicle,3,Omer Cohen,1544,10.4,closed
+T-0946,5/8/2026,5/13/2026,Alpha,Generator,2,Maya Biton,826,2.3,Closed
+T-0947,4/6/2026,,Alpha,Vehicle,1,Maya Biton,1544,16.6,Open
+T-0948,2/24/2026,3/7/2026,Charlie,Vehicle,3,Omer Cohen,2081,4.9,Closed
+T-0949,1/2/2026,,Charlie,Radio,3,Omer Cohen,115 USD,2.4,Open
+T-0950,4/10/2026,,Bravo,Vehicle,2,Lior Azulay,1702,11.9,Open
+T-0951,1/4/2026,1/8/2026,Delta,Generator,2,Lior Azulay,"$1,008",0.5,Closed
+T-0952,3/25/2026,,Bravo,vehicle,3,Yoav Peretz,1329 USD,12.2, open
+T-0953,4/9/2026,,Delta,Vehicle,2,Noa Mizrahi,1541,12.5,Open
+T-0954,6/3/2026,6/5/2026,Bravo,Drone,2,Lior Azulay,1197 USD,6.1,Closed
+T-0955,4/16/2026,,Delta,Generator,1,Maya Biton,"$1,017",2.6,Open
+T-0956,1/27/2026,1/29/2026,Charlie,Night Vision,2,Noa Mizrahi,899 USD,3.2,Closed
+T-0957,6/2/2026,6/13/2026,Bravo,Drone,3,Noa Mizrahi,724,4.8,Closed
+T-0958,2/19/2026,, charlie,Drone,3,Dana Levi,582,7.1,Open
+T-0959,1/23/2026,1/26/2026,Charlie,Drone,2,Omer Cohen,1072,4.2,Closed
+T-0960,4/21/2026,4/22/2026,Echo,Night Vision,1,Lior Azulay,693,4.7,Closed
+T-0961,4/20/2026,5/1/2026,Charlie,Radio,3,Yoav Peretz,175,3.0,CLOSED
+T-0962,1/14/2026,1/17/2026,Charlie,Vehicle,3,Dana Levi,827,11.2,Closed
+T-0963,4/2/2026,4/8/2026,Bravo,Radio,2,Dana Levi,$99,1.8,Closed
+T-0964,1/3/2026,1/6/2026,Charlie,Drone,1,Lior Azulay,1134,6.6,Closed
+T-0965,2/7/2026,2/8/2026,Alpha,Vehicle,1,Noa Mizrahi,"$2,457",9.3,Closed
+T-0966,6/10/2026,6/22/2026,Echo,Radio,3,Omer Cohen,250,2.8,Closed
+T-0967,13/2/2026,5/4/2026,Echo,Night Vision,1,Lior Azulay,$744,6.2,Closed
+T-0968,1/27/2026,2/2/2026,Echo,generator,2,Maya Biton,791,3.5,Closed 
+T-0969,4/23/2026,4/27/2026,Charlie,Night Vision,3,Maya Biton,396,2.9,Closed
+T-0970,5/25/2026,6/1/2026,bravo,Night Vision,3,Maya Biton,492,2.3,Closed
+T-0971,5/30/2026,6/10/2026,Charlie,Night Vision,3,Noa Mizrahi,1215,6.0,Closed
+T-0972,3/1/2026,3/15/2026,Echo,Vehicle,3,Yoav Peretz,860,2.6,Closed
+T-0973,2/19/2026,,Echo,Generator,1,Dana Levi,802,6.7,Open
+T-0974,4/17/2026,,Alpha,Generator,2,Noa Mizrahi,1427,3.1,Open
+T-0975,3/10/2026,,Echo,Vehicle ,1,Noa Mizrahi,1620,11.7,Open 
+T-0976,6/20/2026,7/2/2026,ECHO,Radio,3,Lior Azulay,96,1.8,Closed
+T-0977,4/7/2026,4/9/2026,Bravo,Radio,1,Noa Mizrahi,172,2.7,Closed
+T-0978,6/7/2026,6/14/2026,Echo,Night Vision,3,Lior Azulay,964 USD,4.3,Closed
+T-0979,4/7/2026,4/13/2026,echo,Drone,3,Lior Azulay,947,0.5,Closed
+T-0980,2/18/2026,2/20/2026,Alpha,Night Vision,1,Lior Azulay,798,3.6,Closed
+T-0981,4/9/2026,4/13/2026,Charlie,Night Vision,1,Yoav Peretz,$512,0.7,Closed
+T-0982,6/17/2026,6/22/2026, echo,Radio,2,Yoav Peretz,$157,3.6,Closed
+T-0983,1/18/2026,1/25/2026,Bravo,Generator,2,Yoav Peretz,627,5.5,Closed
+T-0984,6/10/2026,6/19/2026,Bravo,Drone,3,Dana Levi,-120,2.6,closed
+T-0984,6/10/2026,6/19/2026,Bravo,Drone,3,Dana Levi,-120,2.6,closed
+T-0985,2/21/2026,3/1/2026,Delta,Night Vision,3,Dana Levi,539,4.1,Closed
+T-0986,4/10/2026,,Bravo,RADIO,1,Lior Azulay,$85,2.4,Open
+T-0987,6/14/2026,6/17/2026,Alpha,Night Vision ,3,Lior Azulay,$723,5.8,Closed
+T-0988,1/14/2026,1/23/2026,Alpha,generator,2,Yoav Peretz,1067,4.1,Closed 
+T-0989,3/29/2026,3/31/2026,Alpha,Radio,1,Dana Levi,53,1.8,Closed
+T-0990,6/2/2026,6/14/2026,Bravo,Drone,3,Noa Mizrahi,681,3.0,Closed
+T-0991,2/18/2026,2/24/2026,Bravo,Radio,2,Dana Levi,$150,2.7,Closed
+T-0992,2/27/2026,3/5/2026,charlie,Night Vision,2,Yoav Peretz,2704,5.6,Closed
+T-0993,1/18/2026,1/26/2026, bravo,DRONE,1,Maya Biton,807,9.4,Closed
+T-0994,2/8/2026,2/12/2026,Charlie,Night Vision,2,Omer Cohen,633 USD,4.0,Closed
+T-0995,3/8/2026,3/20/2026,Alpha ,Drone,2,Noa Mizrahi,1812,4.3,Closed
+T-0996,2/2/2026,2/13/2026,Alpha,Drone,3,Yoav Peretz,pending,5.2,Closed
+T-0997,2/3/2026,2/11/2026,Echo,Drone,3,Dana Levi,536,5.1,Closed
+T-0998,2/8/2026,2/12/2026,Charlie,Night Vision,2,Dana Levi,755,3.3,Closed
+T-0999,3/12/2026,3/15/2026, bravo,Vehicle,1,Dana Levi,"$2,401",9.2,Closed
+T-1000,1/2/2026,1/5/2026,Charlie,Vehicle,1,Maya Biton,1776,5.5,Closed
+T-1001,6/15/2026,6/23/2026,Delta,VEHICLE,2,Yoav Peretz,"$1,238",11.7,Closed
+T-1002,3/6/2026,3/7/2026,Charlie,Night Vision,1,Lior Azulay,724,5.9,Closed
+T-1003,5/5/2026,5/11/2026,Delta,GENERATOR,3,Maya Biton,437,6.5,closed
+T-1004,2/8/2026,2/11/2026,Alpha,Night Vision,1,Noa Mizrahi,796 USD,2.1,Closed
+T-1005,2/26/2026,,Alpha,Drone,2,Maya Biton,"$1,275",6.0, open
+T-1006,6/29/2026,,Charlie ,Night Vision,3,Dana Levi,449,3.0,Open
+T-1007,4/6/2026,4/13/2026,Alpha,Night Vision,2,Yoav Peretz,647,4.0,Closed
+T-1008,4/4/2026,4/10/2026,Bravo,Vehicle,1,Dana Levi,640 USD,11.0,Closed
+T-1009,1/11/2026,1/17/2026,Alpha,Radio,2,Yoav Peretz,167,3.1, closed
+T-1010,3/30/2026,4/1/2026,Delta ,Vehicle,2,Maya Biton,1337,10.0,Closed
+T-1011,1/7/2026,1/14/2026,Echo,Generator,3,Dana Levi,1272 USD,13.6,Closed
+T-1012,1/16/2026,1/28/2026,Echo,Generator,3,Dana Levi,631,6.9,Closed 
+T-1013,1/29/2026,2/5/2026,Bravo,RADIO,3,Noa Mizrahi,$146,3.8,Closed
+T-1014,2/5/2026,2/13/2026,Charlie, generator,3,Noa Mizrahi,600,7.2,Closed 
+T-1015,3/11/2026,3/20/2026,Echo,Generator ,3,Lior Azulay,2336,7.9,closed
+T-1016,4/27/2026,5/6/2026,Delta,Generator,3,Lior Azulay,926,7.9,Closed 
+T-1017,2/5/2026,2/17/2026,Bravo,Drone,3,Yoav Peretz,1133,2.6,Closed
+T-1018,5/10/2026,5/13/2026,Charlie,Radio,3,Noa Mizrahi,$188,1.5,Closed
+T-1019,1/11/2026,1/16/2026,Echo,Drone,2,Yoav Peretz,893,4.4,Closed
+T-1020,3/15/2026,3/18/2026,Bravo ,Generator,1,Maya Biton,"$1,290",6.0,Closed
+T-1021,1/23/2026,1/26/2026,Charlie,Generator,2,Noa Mizrahi,1078,11.6,Closed
+T-1022,3/27/2026,4/9/2026,Alpha,Radio,3,Yoav Peretz,100,1.6,Closed
+T-1023,6/29/2026,7/3/2026,Charlie,Radio,3,Noa Mizrahi,189,2.0,Closed
+T-1024,5/26/2026,5/30/2026,Delta,Drone,2,Noa Mizrahi,1172,1.8,Closed
+T-1025,6/6/2026,6/11/2026,Alpha,Generator,1,Yoav Peretz,1211,5.8,Closed
+T-1026,4/9/2026,4/18/2026,Delta,Drone,3,Maya Biton,1210,6.2,closed
+T-1027,3/17/2026,3/19/2026,Delta,Vehicle,2,Maya Biton,"$1,121",7.4,Closed
+T-1028,3/8/2026,3/19/2026,Charlie, generator,3,Omer Cohen,1104,6.2,Closed 
+T-1029,3/8/2026,,DELTA,Night Vision,2,Maya Biton,729,2.3,Open
+T-1030,4/25/2026,4/26/2026,Charlie,Radio,1,Omer Cohen,151,0.5,Closed
+T-1031,5/14/2026,5/19/2026,Bravo ,VEHICLE,2,Lior Azulay,2277,12.0,Closed
+T-1032,2/19/2026,,Echo,Night Vision,1,Noa Mizrahi,$598,5.6,Open
+T-1033,6/4/2026,6/6/2026,Charlie,Drone,1,Dana Levi,624 USD,6.3,CLOSED
+T-1034,1/1/2026,1/7/2026,Delta,Vehicle,2,Omer Cohen,"$1,430",4.4,Closed
+T-1035,2/8/2026,2/13/2026,ECHO,Radio,1,Yoav Peretz,144,0.8,Closed
+T-1036,6/28/2026,7/8/2026,Charlie,Vehicle,3,Lior Azulay,1726,13.0,Closed
+T-1037,1/28/2026,2/6/2026,Charlie,Radio,3,Maya Biton,167 USD,0.5,Closed
+T-1038,1/8/2026,1/16/2026,alpha,Vehicle,3,Dana Levi,1209 USD,8.9,Closed
+T-1039,1/1/2026,1/6/2026,Alpha,Generator,2,Noa Mizrahi,600,4.8,Closed
+T-1040,3/21/2026,3/28/2026,Echo,Radio,3,Noa Mizrahi,190,3.9,Closed 
+T-1041,1/6/2026,1/11/2026,Alpha, drone,3,Dana Levi,2217,6.2,Closed
+T-1042,2/19/2026,2/25/2026,Echo ,Night Vision,3,Omer Cohen,880,1.4,Closed
+T-1043,2/1/2026,2/10/2026,Bravo,Vehicle,3,Omer Cohen,"$1,235",9.8,Closed
+T-1044,,,Alpha,Radio,3,Yoav Peretz,$193,1.6,Open
+T-1045,3/1/2026,3/3/2026,Alpha,Drone,2,Dana Levi,1135,3.8, closed
+T-1046,5/1/2026,5/3/2026,DELTA,vehicle,2,Lior Azulay,1015,9.5,Closed
+T-1047,4/24/2026,4/28/2026,Echo,Vehicle,3,Dana Levi,1240 USD,12.8,Closed
+T-1048,5/27/2026,6/3/2026,Bravo,Night Vision,3,Lior Azulay,691,6.3,Closed
+T-1049,1/11/2026,1/18/2026,Charlie,Radio,3,Maya Biton,173,2.8,Closed
+T-1050,2/23/2026,2/26/2026,Delta,Night Vision,1,Noa Mizrahi,1224 USD,2.3,Closed
+T-1051,6/13/2026,6/21/2026,Charlie,Radio,3,Noa Mizrahi,$156,3.3,Closed
+T-1052,2/26/2026,2/28/2026,Charlie,Night Vision,1,Lior Azulay,1139,6.1,Closed
+T-1053,3/19/2026,3/22/2026,Charlie,Night Vision,2,Dana Levi,1125,5.6,Closed
+T-1054,4/22/2026,4/24/2026,Bravo,Drone,2,Dana Levi,1893,3.4,Closed
+T-1055,1/23/2026,1/29/2026,Delta ,NIGHT VISION,2,Dana Levi,648 USD,3.3,Closed
+T-1056,5/5/2026,5/11/2026,Delta,Generator,2,Omer Cohen,771,7.8,Closed
+T-1057,3/29/2026,4/4/2026,Charlie,Night Vision,2,Omer Cohen,3187 USD,5.1,Closed
+T-1058,4/1/2026,4/7/2026,Delta,Night Vision,2,Omer Cohen,$429,5.0,Closed
+T-1059,2/14/2026,2/17/2026,bravo,Radio,1,Omer Cohen,81,2.1,Closed
+T-1060,4/11/2026,4/20/2026,Echo,Radio,3,Dana Levi,192,1.5,Closed
+T-1061,5/11/2026,5/15/2026,Bravo,Night Vision,3,Dana Levi,740,7.0,Closed
+T-1062,1/13/2026,1/16/2026,Delta,Night Vision,3,Omer Cohen,583,4.7,Closed
+T-1063,3/21/2026,,Alpha,RADIO,2,Lior Azulay,$115,1.0,Open
+T-1064,6/6/2026,6/17/2026,Charlie,Radio,3,Lior Azulay,146 USD,2.9,Closed
+T-1065,5/28/2026,6/2/2026,ALPHA,Radio,2,Dana Levi,172,2.8,Closed
+T-1066,4/29/2026,5/11/2026,Alpha,Generator,3,Dana Levi,$856,8.2,Closed
+T-1067,4/5/2026,4/7/2026,Bravo,Vehicle,1,Noa Mizrahi,1155,3.4,closed
+T-1068,3/16/2026,3/19/2026,Alpha,Radio,3,Lior Azulay,$124,2.5,Closed
+T-1069,5/11/2026,5/22/2026,Echo,Night Vision,3,Omer Cohen,1061,5.3,Closed
+T-1070,5/10/2026,5/18/2026,Delta,Vehicle,2,Noa Mizrahi,604,9.8,Closed
+T-1071,5/18/2026,5/30/2026,Alpha,Generator,3,Dana Levi,424,5.8,Closed
+T-1072,2/15/2026,2/26/2026,Charlie,Generator ,3,Omer Cohen,1181,3.1,Closed
+T-1073,3/3/2026,3/12/2026,Bravo,Radio,3,Maya Biton,233,3.2,Closed
+T-1074,4/21/2026,,Charlie,Vehicle,3,Lior Azulay,769 USD,5.2,Open
+T-1075,6/9/2026,6/15/2026,Alpha,Night Vision,2,Noa Mizrahi,$304,4.7,CLOSED
+T-1076,5/7/2026,5/10/2026,Echo,Generator,2,Dana Levi,537,9.3,Closed
+T-1077,3/19/2026,3/27/2026,Bravo,Radio,2,Noa Mizrahi,137,2.7,Closed
+T-1078,2/7/2026,2/8/2026,Charlie,Vehicle,1,Maya Biton,629,6.7,Closed
+T-1078,2/7/2026,2/8/2026,Charlie,Vehicle,1,Maya Biton,629,6.7,Closed
+T-1079,6/23/2026,6/26/2026,Alpha ,Radio,1,Maya Biton,0,2.5,Closed
+T-1080,5/6/2026,5/8/2026,Bravo,Radio,1,Lior Azulay,,3.5,Closed
+T-1081,1/18/2026,1/20/2026,Charlie,Generator,1,Dana Levi,824,4.9,Closed
+T-1082,2/8/2026,2/11/2026,Echo,Radio,1,Maya Biton,185,2.1,Closed
+T-1083,4/20/2026,4/26/2026,Charlie,Generator,3,Noa Mizrahi,1322,4.7,Closed 
+T-1084,3/30/2026,4/4/2026,Charlie,Generator ,3,Maya Biton,680,4.3,Closed
+T-1085,4/13/2026,4/19/2026,Echo,Radio,2,Maya Biton,204,1.6,Closed
+T-1086,6/1/2026,6/7/2026,Charlie,Generator,1,Yoav Peretz,740,6.3,Closed
+T-1087,6/26/2026,6/29/2026,Alpha,Night Vision,3,Dana Levi,783,3.2,Closed
+T-1088,5/14/2026,5/18/2026,Charlie,VEHICLE,3,Dana Levi,1565,15.4,Closed
+T-1089,3/24/2026,3/29/2026,Bravo,Vehicle,2,Dana Levi,1610,9.6,Closed
+T-1090,3/30/2026,,CHARLIE,Night Vision,1,Maya Biton,$108,1.5,Open
+T-1091,6/16/2026,6/23/2026,Delta,Generator,3,Yoav Peretz,625,9.6,Closed
+T-1092,3/10/2026,,Delta,Drone,2,Maya Biton,1142,7.7,Open
+T-1093,4/5/2026,4/10/2026,Echo,generator,3,Maya Biton,955 USD,5.9,Closed
+T-1094,3/5/2026,3/14/2026,Bravo,Vehicle,2,Yoav Peretz,1392,8.4,Closed
+T-1095,2/7/2026,2/18/2026,Delta,Radio,3,Omer Cohen,167,2.7,Closed
+T-1096,3/28/2026,4/6/2026,Bravo,Generator,3,Omer Cohen,917,4.9, closed
+T-1097,4/30/2026,5/5/2026,Bravo,Generator,3,Lior Azulay,1120,4.0,Closed
+T-1098,5/29/2026,6/9/2026,Echo,Night Vision,3,Dana Levi,$835,4.4,Closed
+T-1099,5/28/2026,5/30/2026,bravo,VEHICLE,1,Maya Biton,216,6.6,Closed
+T-1100,6/8/2026,6/11/2026,Alpha ,Radio,2,Maya Biton,157,2.9,Closed
+T-1101,6/4/2026,6/15/2026,Alpha,Generator,3,Dana Levi,869,6.9,Closed
+T-1102,3/13/2026,3/14/2026,Echo,Radio,1,Dana Levi,185 USD,3.7,Closed
+T-1103,4/6/2026,4/12/2026,Echo,Radio ,2,Lior Azulay,116,1.6,Closed
+T-1104,6/7/2026,6/15/2026,Echo,Radio,3,Omer Cohen,,2.1,Closed
+T-1105,3/21/2026,3/25/2026,Alpha,Radio,2,Maya Biton,246,3.3,Closed
+T-1106,5/9/2026,5/17/2026,Bravo,Radio,3,Omer Cohen,pending,2.7,Closed
+T-1107,4/6/2026,4/10/2026,Charlie, vehicle,2,Lior Azulay,1716,3.6,Closed
+T-1108,5/12/2026,5/17/2026,Alpha,Generator,2,Dana Levi,973,3.6, closed
+T-1109,1/21/2026,1/27/2026,Delta,Radio ,2,Dana Levi,92,3.2,Closed
+T-1110,1/4/2026,1/15/2026,BRAVO,Drone,3,Yoav Peretz,567,8.9,Closed
+T-1111,5/3/2026,5/8/2026,CHARLIE,Radio,2,Lior Azulay,$128,3.2,closed
+T-1112,3/4/2026,3/10/2026,Alpha ,Generator ,2,Maya Biton,1094 USD,5.5,Closed
+T-1113,3/14/2026,3/20/2026,Echo ,Generator,2,Omer Cohen,1141,6.6,Closed 
+T-1114,5/23/2026,5/27/2026,Echo ,Generator,2,Lior Azulay,1321 USD,5.2,Closed
+T-1115,1/13/2026,1/18/2026,Charlie ,Drone,2,Lior Azulay,954 USD,6.6,Closed
+T-1116,6/19/2026,6/23/2026, alpha,Generator,2,Maya Biton,1551,8.5,Closed 
+T-1117,4/9/2026,4/16/2026,Alpha,Drone,3,Omer Cohen,1459,5.0, closed
+T-1118,1/30/2026,2/4/2026,Bravo,Generator,3,Lior Azulay,1230,5.7, closed
+T-1119,5/18/2026,5/21/2026,Bravo,Radio,1,Noa Mizrahi,88,3.8,CLOSED
+T-1120,4/8/2026,4/13/2026,Alpha,Vehicle,2,Yoav Peretz,1036,14.8, closed
+T-1121,4/17/2026,4/21/2026,Bravo,Drone,3,Maya Biton,2940,4.5,Closed 
+T-1122,6/16/2026,6/19/2026,Delta,Radio,1,Dana Levi,$108,1.6,Closed
+T-1123,3/4/2026,3/10/2026,Echo,Drone,2,Maya Biton,"$1,591",5.7,CLOSED
+T-1124,2/6/2026,2/8/2026, echo,Vehicle,1,Omer Cohen,2330,10.8,Closed
+T-1125,2/30/2026,6/30/2026, delta,Vehicle,3,Noa Mizrahi,"$1,974",5.7,Closed
+T-1126,4/15/2026,5/1/2026,Delta,Radio,3,Yoav Peretz,160 USD,2.5,Closed
+T-1127,6/10/2026,6/17/2026,Echo, vehicle,3,Noa Mizrahi,2103,11.1,CLOSED
+T-1128,2/26/2026,2/28/2026,Alpha ,Drone,2,Omer Cohen,533,4.2,Closed
+T-1129,5/31/2026,6/3/2026,Alpha,Night Vision,2,Omer Cohen,$744,3.0,Closed
+T-1130,5/5/2026,5/11/2026,Alpha,Generator,3,Omer Cohen,1266,3.3,Closed
+T-1131,2/10/2026,2/24/2026,Delta,Night Vision,3,Dana Levi,944,2.4,Closed
+T-1131,2/10/2026,2/24/2026,Delta,Night Vision,3,Dana Levi,944,2.4,Closed
+T-1132,1/8/2026,1/14/2026,Bravo ,Night Vision,3,Noa Mizrahi,1017 USD,4.4,Closed
+T-1133,2/9/2026,2/11/2026,Echo,Radio,1,Dana Levi,171,2.9,CLOSED
+T-1134,5/17/2026,5/18/2026,Charlie,Vehicle,1,Maya Biton,2062,10.0,Closed
+T-1135,6/27/2026,7/4/2026,Bravo ,Radio,3,Dana Levi,127,1.5,Closed
+T-1136,3/21/2026,4/2/2026,Charlie,Night Vision,3,Yoav Peretz,806,6.1,Closed
+T-1137,2/8/2026,,Echo,Radio,2,Lior Azulay,118,1.5,OPEN
+T-1138,6/30/2026,,Alpha, radio,3,Dana Levi,95,0.7,Open
+T-1139,6/19/2026,,Charlie,Radio,2,Yoav Peretz,156,4.5,Open
+T-1140,4/9/2026,4/15/2026,Charlie,RADIO,2,Noa Mizrahi,82,2.5,Closed
+T-1141,6/24/2026,6/27/2026,BRAVO,Vehicle,1,Maya Biton,1478 USD,11.4,Closed
+T-1142,1/21/2026,1/23/2026, alpha,Night Vision ,1,Lior Azulay,1226,4.5,Closed
+T-1143,5/21/2026,5/22/2026,Echo,Drone,1,Maya Biton,1230 USD,,Closed
+T-1144,4/3/2026,, echo,Vehicle,3,Maya Biton,1298,11.7,Open
+T-1145,1/13/2026,1/24/2026,Delta,Drone,3,Maya Biton,843,6.4,Closed
+T-1146,2/8/2026,2/16/2026, delta,Vehicle,3,Omer Cohen,1643,14.9,Closed
+T-1147,4/5/2026,4/10/2026,Alpha,VEHICLE,3,Dana Levi,1625,8.5,Closed
+T-1148,1/27/2026,,Bravo ,Night Vision,3,Noa Mizrahi,225,4.2,open
+T-1149,2/21/2026,3/4/2026,Alpha,Night Vision,3,Yoav Peretz,263,4.1,Closed 
+T-1150,1/27/2026,2/4/2026,Alpha,Generator,3,Lior Azulay,595 USD,1.4,Closed
+T-1151,6/18/2026,6/22/2026,Echo,Drone,2,Noa Mizrahi,"$1,488",3.9,closed
+T-1152,6/15/2026,,Bravo,Radio,3,Yoav Peretz,118,2.9,Open
+T-1153,6/25/2026,7/7/2026,Bravo,Night Vision,3,Dana Levi,748,4.9,Closed
+T-1154,5/29/2026,6/1/2026,Echo,Radio,1,Yoav Peretz,96,1.7,Closed
+T-1155,5/21/2026,6/1/2026,Alpha,Radio ,3,Omer Cohen,204 USD,2.4,Closed
+T-1156,4/13/2026,4/16/2026,Delta,Vehicle,2,Dana Levi,"$1,419",9.2,Closed
+T-1157,2/11/2026,2/14/2026,Echo,Generator,2,Dana Levi,458,7.5,Closed
+T-1158,3/10/2026,3/24/2026,Alpha, night vision,3,Maya Biton,1206,6.8,Closed
+T-1159,1/26/2026,,Delta,NIGHT VISION,2,Noa Mizrahi,1209,3.9,Open
+T-1160,5/27/2026,5/28/2026,Charlie,Drone,1,Maya Biton,"$1,656",6.6,Closed
+T-1161,5/27/2026,5/29/2026,Alpha,Drone,2,Omer Cohen,1483,4.3,closed
+T-1162,6/21/2026,, echo,Radio,1,Maya Biton,164,4.3,Open
+T-1163,3/23/2026,,Echo,Night Vision,1,Yoav Peretz,,7.1,Open
+T-1164,4/24/2026,4/29/2026,Echo,Drone,3,Lior Azulay,873,3.4,Closed
+T-1165,3/22/2026,4/3/2026,Bravo,Radio,3,Dana Levi,181,3.4, closed
+T-1166,4/5/2026,,Echo,Vehicle,3,Noa Mizrahi,1655 USD,10.7,Open
+T-1167,1/23/2026,2/7/2026,Alpha,Drone,3,Yoav Peretz,900,5.3,Closed
+T-1168,3/17/2026,,Delta,RADIO,2,Yoav Peretz,61,2.5,Open
+T-1169,1/6/2026,1/17/2026,Charlie,Drone,3,Lior Azulay,1501,3.6,Closed
+T-1170,5/6/2026,5/10/2026,Bravo,Vehicle,2,Dana Levi,2758,9.2,Closed
+T-1171,1/21/2026,1/23/2026,Bravo,Radio,1,Lior Azulay,156,1.1,Closed
+T-1172,6/7/2026,6/8/2026,Bravo,VEHICLE,1,Dana Levi,1232,11.4,Closed
+T-1173,6/10/2026,6/12/2026,Bravo,Generator,2,Noa Mizrahi,$942,1.4,Closed
+T-1174,3/27/2026,3/31/2026,Echo,Radio,2,Maya Biton,158,2.2,Closed
+T-1175,5/9/2026,5/11/2026, charlie,Radio,2,Omer Cohen,197 USD,1.6,Closed
+T-1176,5/14/2026,5/19/2026,Bravo,Radio,3,Lior Azulay,233,5.1,Closed
+T-1177,5/6/2026,5/12/2026,Alpha,Vehicle,2,Yoav Peretz,1369,5.6,Closed
+T-1178,3/17/2026,3/22/2026,Delta,Generator,2,Yoav Peretz,443,10.5,Closed
+T-1179,1/5/2026,1/8/2026,Echo,Night Vision,2,Dana Levi,861,6.3,Closed
+T-1180,6/23/2026,6/29/2026,Alpha ,RADIO,2,Maya Biton,84,3.4,Closed
+T-1181,4/2/2026,4/4/2026,Alpha,Radio ,2,Maya Biton,51,4.3,Closed 
+T-1182,2/16/2026,2/19/2026,Echo,Drone,2,Maya Biton,943,2.5,Closed
+T-1183,1/6/2026,1/8/2026, bravo,Radio,1,Lior Azulay,$159,2.7, closed
+T-1184,2/17/2026,2/21/2026,Delta,Night Vision,2,Yoav Peretz,639,5.8,Closed
+T-1184,2/17/2026,2/21/2026,Delta,Night Vision,2,Yoav Peretz,639,5.8,Closed
+T-1185,4/20/2026,5/2/2026, alpha,Vehicle,3,Lior Azulay,1047,3.7,Closed
+T-1186,4/26/2026,5/4/2026,Alpha,Radio,3,Lior Azulay,139,0.9,Closed
+T-1187,5/13/2026,5/18/2026,Delta,Generator,2,Maya Biton,1492,9.8,Closed
+T-1188,1/8/2026,1/17/2026,Alpha,Drone,2,Yoav Peretz,297 USD,5.4,Closed
+T-1189,2/13/2026,2/16/2026,Alpha ,Vehicle,1,Noa Mizrahi,"$2,413",14.5,Closed
+T-1190,3/14/2026,3/20/2026,Delta,Night Vision,2,Noa Mizrahi,1138,2.8,Closed
+T-1191,5/20/2026,5/25/2026,Echo,Drone,2,Yoav Peretz,1983,1.9,Closed
+T-1192,3/15/2026,3/21/2026,Charlie,NIGHT VISION,3,Noa Mizrahi,485,3.8,Closed
+T-1193,2/27/2026,3/5/2026,Alpha,Radio,3,Maya Biton,206,3.6,Closed
+T-1194,2/7/2026,2/15/2026,Echo,Vehicle,3,Lior Azulay,645,14.0,Closed
+T-1195,4/22/2026,4/23/2026,Delta,Radio,1,Maya Biton,496,3.8,Closed
+T-1196,6/5/2026,6/11/2026,Charlie,Vehicle,3,Lior Azulay,998 USD,11.4,Closed
+T-1197,5/28/2026,5/31/2026,Charlie, night vision,2,Omer Cohen,941 USD,5.8,Closed
+T-1198,1/16/2026,1/26/2026,Echo,Generator,3,Noa Mizrahi,497 USD,7.1,Closed
+T-1199,2/14/2026,2/17/2026,Delta,RADIO,1,Lior Azulay,149,1.0,Closed
+T-1200,6/29/2026,7/6/2026,ECHO,Radio,3,Dana Levi,162,2.5,Closed
